@@ -1,0 +1,9 @@
+config,cycles_mean,lo,hi
+"B2 return, MTS 1s (baseline)",15.475,14.515625,16.4125
+"B2 return, MTS 2s",8.325,7.79375,8.86875
+"B2 return, MTS 3s",5.20625,4.86875,5.55
+"B2 return, MTS 4s",5.2125,4.8875,5.525
+"B2 return, Hys 4dB",7.4875,6.671875,8.30625
+"B2 return, Hys 6dB",2.1,1.6875,2.596875
+"B1 return (absolute), MTS 1s",1.8,1.375,2.24375
+"B1 return (absolute), MTS 3s",0.675,0.48125,0.875

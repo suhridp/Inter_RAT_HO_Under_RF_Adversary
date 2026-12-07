@@ -1,0 +1,4 @@
+strategy,premature_pct,rlf_pct,avg_power_rel
+continuous,59.7916666666667,86.25,1
+oracle-timed,0,8.125,0.914583333333333
+blind-duty,37.7083333333333,2.08333333333333,1
