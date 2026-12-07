@@ -1,0 +1,4 @@
+strategy,reactive_rlf_pct,mie_rlf_pct
+S0 2-band (diverse free),53.75,0
+S1 3-band (diverse jammed),53.75,52.2916666666667
+S2 provisioning denied,84.375,84.375

@@ -1,0 +1,5 @@
+scheme,attack_rlf_pct,benign_falseHO_pct,clean_interv_pct,provisioning_branches
+reactive,24.7916666666667,76.875,86.4583333333333,0
+predictive,25.4166666666667,67.5,86.4583333333333,1
+P-CHO,0,23.5416666666667,61.25,2
+MIE,0,13.75,32.7083333333333,2

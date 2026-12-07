@@ -1,0 +1,1763 @@
+
+================ PAPER SPINE RUN ================
+runId=20261206_160241215_seed20261203 | nDep=24 | quick=0 | seedBase=20261203 | preserveCanonical=0
+coreArt=C:\Users\IITG\Desktop\teda base paer works\matlab 5g\canonical_project_pre_smoke\canonical_project_v4\core_umi complete_implemenation\core\artifacts
+projArt=C:\Users\IITG\Desktop\teda base paer works\matlab 5g\canonical_project_pre_smoke\canonical_project_v4\core_umi complete_implemenation\artifacts
+runDir =C:\Users\IITG\Desktop\teda base paer works\matlab 5g\canonical_project_pre_smoke\canonical_project_v4\core_umi complete_implemenation\artifacts\SPINE_RUNS\20261206_160241215_seed20261203
+MATLAB=25.1.0.2943329 (R2025a) | computer=PCWIN64 | started=20261206T160241
+
+----- GEOMETRY -----
+
+[exp100] seed=20261203 ...
+EXP-100 realistic headline | 24 dep x 20 UEs | servJam -50 tgtJam -50 dBm | edge-roam geometry
+  regimes EPRE = [0.1        0.01] | schedules = {sustained, blind-duty} | duty 50%/1.00s
+  reg 1 (EPRE 10%) dep  1 ( 5.0 m/s) done
+  reg 1 (EPRE 10%) dep  2 ( 7.5 m/s) done
+  reg 1 (EPRE 10%) dep  3 (10.0 m/s) done
+  reg 1 (EPRE 10%) dep  4 (12.5 m/s) done
+  reg 1 (EPRE 10%) dep  5 (15.0 m/s) done
+  reg 1 (EPRE 10%) dep  6 (17.5 m/s) done
+  reg 1 (EPRE 10%) dep  7 (20.0 m/s) done
+  reg 1 (EPRE 10%) dep  8 ( 5.0 m/s) done
+  reg 1 (EPRE 10%) dep  9 ( 7.5 m/s) done
+  reg 1 (EPRE 10%) dep 10 (10.0 m/s) done
+  reg 1 (EPRE 10%) dep 11 (12.5 m/s) done
+  reg 1 (EPRE 10%) dep 12 (15.0 m/s) done
+  reg 1 (EPRE 10%) dep 13 (17.5 m/s) done
+  reg 1 (EPRE 10%) dep 14 (20.0 m/s) done
+  reg 1 (EPRE 10%) dep 15 ( 5.0 m/s) done
+  reg 1 (EPRE 10%) dep 16 ( 7.5 m/s) done
+  reg 1 (EPRE 10%) dep 17 (10.0 m/s) done
+  reg 1 (EPRE 10%) dep 18 (12.5 m/s) done
+  reg 1 (EPRE 10%) dep 19 (15.0 m/s) done
+  reg 1 (EPRE 10%) dep 20 (17.5 m/s) done
+  reg 1 (EPRE 10%) dep 21 (20.0 m/s) done
+  reg 1 (EPRE 10%) dep 22 ( 5.0 m/s) done
+  reg 1 (EPRE 10%) dep 23 ( 7.5 m/s) done
+  reg 1 (EPRE 10%) dep 24 (10.0 m/s) done
+  reg 2 (EPRE 1%) dep  1 ( 5.0 m/s) done
+  reg 2 (EPRE 1%) dep  2 ( 7.5 m/s) done
+  reg 2 (EPRE 1%) dep  3 (10.0 m/s) done
+  reg 2 (EPRE 1%) dep  4 (12.5 m/s) done
+  reg 2 (EPRE 1%) dep  5 (15.0 m/s) done
+  reg 2 (EPRE 1%) dep  6 (17.5 m/s) done
+  reg 2 (EPRE 1%) dep  7 (20.0 m/s) done
+  reg 2 (EPRE 1%) dep  8 ( 5.0 m/s) done
+  reg 2 (EPRE 1%) dep  9 ( 7.5 m/s) done
+  reg 2 (EPRE 1%) dep 10 (10.0 m/s) done
+  reg 2 (EPRE 1%) dep 11 (12.5 m/s) done
+  reg 2 (EPRE 1%) dep 12 (15.0 m/s) done
+  reg 2 (EPRE 1%) dep 13 (17.5 m/s) done
+  reg 2 (EPRE 1%) dep 14 (20.0 m/s) done
+  reg 2 (EPRE 1%) dep 15 ( 5.0 m/s) done
+  reg 2 (EPRE 1%) dep 16 ( 7.5 m/s) done
+  reg 2 (EPRE 1%) dep 17 (10.0 m/s) done
+  reg 2 (EPRE 1%) dep 18 (12.5 m/s) done
+  reg 2 (EPRE 1%) dep 19 (15.0 m/s) done
+  reg 2 (EPRE 1%) dep 20 (17.5 m/s) done
+  reg 2 (EPRE 1%) dep 21 (20.0 m/s) done
+  reg 2 (EPRE 1%) dep 22 ( 5.0 m/s) done
+  reg 2 (EPRE 1%) dep 23 ( 7.5 m/s) done
+  reg 2 (EPRE 1%) dep 24 (10.0 m/s) done
+
+ GEOMETRY REALISM (min serving SINR per UE, edge-roam vs controlled-radial exp95)
+  EPRE   10% : serving-SINR median  +2.3 dB  5th pct -24.4 dB  95th  +8.2 dB | escape-need 88.5% of UEs
+  EPRE    1% : serving-SINR median  -7.2 dB  5th pct -25.9 dB  95th  -1.6 dB | escape-need 100.0% of UEs
+
+==== EPRE 10%  (escape-denial RLF %, cluster 95% CI) ====
+ schedule: sustained   |  RLF over ALL UEs (population)      |  RLF among crossers (conditional)
+   A clean/clean      :   0.0 [0.0,0.0]                0.0 [0.0,0.0]
+   B serv-only        :   0.4 [0.0,1.5]                0.5 [0.0,1.6]
+   C tgt-only         :   6.9 [2.9,11.7]                7.8 [3.5,13.0]
+   D both (undef)     :  18.5 [12.3,25.4]               20.9 [13.9,28.0]
+   D+def (RA-BRAHC)   :   0.4 [0.0,1.5]                0.5 [0.0,1.7]
+   -> escape-denial D-B (both minus serving-only): +18.1 pp (population)
+      target interference MATTERS here (D CI 12.1 > B CI 1.5)
+      defence closes: D 18.5% -> D+def 0.4% (-18.1 pp)
+ schedule: blind-duty  |  RLF over ALL UEs (population)      |  RLF among crossers (conditional)
+   A clean/clean      :   0.0 [0.0,0.0]                0.0 [0.0,0.0]
+   B serv-only        :   0.0 [0.0,0.0]                0.0 [0.0,0.0]
+   C tgt-only         :   2.3 [0.6,4.6]                2.6 [0.7,5.2]
+   D both (undef)     :   2.5 [0.6,4.8]                2.8 [0.7,5.5]
+   D+def (RA-BRAHC)   :   0.0 [0.0,0.0]                0.0 [0.0,0.0]
+   -> escape-denial D-B (both minus serving-only): +2.5 pp (population)
+      target interference MATTERS here (D CI 0.6 > B CI 0.0)
+      defence closes: D 2.5% -> D+def 0.0% (-2.5 pp)
+
+==== EPRE 1%  (escape-denial RLF %, cluster 95% CI) ====
+ schedule: sustained   |  RLF over ALL UEs (population)      |  RLF among crossers (conditional)
+   A clean/clean      :   0.2 [0.0,1.0]                0.2 [0.0,1.0]
+   B serv-only        :   2.7 [0.8,4.8]                2.7 [0.8,5.0]
+   C tgt-only         :  11.9 [6.7,17.5]               11.9 [6.5,17.7]
+   D both (undef)     : 100.0 [100.0,100.0]              100.0 [100.0,100.0]
+   D+def (RA-BRAHC)   :   2.7 [1.0,5.0]                2.7 [0.8,5.0]
+   -> escape-denial D-B (both minus serving-only): +97.3 pp (population)
+      target interference MATTERS here (D CI 100.0 > B CI 5.0)
+      defence closes: D 100.0% -> D+def 2.7% (-97.3 pp)
+ schedule: blind-duty  |  RLF over ALL UEs (population)      |  RLF among crossers (conditional)
+   A clean/clean      :   0.2 [0.0,0.9]                0.2 [0.0,1.0]
+   B serv-only        :   0.2 [0.0,1.0]                0.2 [0.0,1.0]
+   C tgt-only         :   4.0 [1.5,6.9]                4.0 [1.7,7.1]
+   D both (undef)     :   4.6 [2.1,7.7]                4.6 [1.9,7.7]
+   D+def (RA-BRAHC)   :   0.2 [0.0,0.8]                0.2 [0.0,1.0]
+   -> escape-denial D-B (both minus serving-only): +4.4 pp (population)
+      target interference MATTERS here (D CI 2.1 > B CI 0.8)
+      defence closes: D 4.6% -> D+def 0.2% (-4.4 pp)
+
+ Read: this is the realistic in-scope headline. Compare the 10% population RLF for D (both, undefended)
+ against exp48/exp71 (1% EPRE, monotone geometry). If 10%-D(sustained) stays high -> the loud two-band
+ attack denies escape for real (claim survives, reframed per caveat D). If 10%-D(blind-duty) is low while
+ sustained is high -> loudness, not alignment, is the lever (invert the slogan). D-B isolates the
+ escape-denial contribution at the realistic corner. Saved EXP100.
+[exp100] OK (117.0s) -> 1/1 csv
+
+[exp101] seed=20261204 ...
+EXP-101 mobile adversary | 24 dep x 20 UEs | jammer speed 15 m/s | EIRP sweep [0  10  20  30  40] dBm | EPRE 10%
+  EIRP   0 dBm  dep  1 ( 5.0 m/s) done
+  EIRP   0 dBm  dep  2 ( 7.5 m/s) done
+  EIRP   0 dBm  dep  3 (10.0 m/s) done
+  EIRP   0 dBm  dep  4 (12.5 m/s) done
+  EIRP   0 dBm  dep  5 (15.0 m/s) done
+  EIRP   0 dBm  dep  6 (17.5 m/s) done
+  EIRP   0 dBm  dep  7 (20.0 m/s) done
+  EIRP   0 dBm  dep  8 ( 5.0 m/s) done
+  EIRP   0 dBm  dep  9 ( 7.5 m/s) done
+  EIRP   0 dBm  dep 10 (10.0 m/s) done
+  EIRP   0 dBm  dep 11 (12.5 m/s) done
+  EIRP   0 dBm  dep 12 (15.0 m/s) done
+  EIRP   0 dBm  dep 13 (17.5 m/s) done
+  EIRP   0 dBm  dep 14 (20.0 m/s) done
+  EIRP   0 dBm  dep 15 ( 5.0 m/s) done
+  EIRP   0 dBm  dep 16 ( 7.5 m/s) done
+  EIRP   0 dBm  dep 17 (10.0 m/s) done
+  EIRP   0 dBm  dep 18 (12.5 m/s) done
+  EIRP   0 dBm  dep 19 (15.0 m/s) done
+  EIRP   0 dBm  dep 20 (17.5 m/s) done
+  EIRP   0 dBm  dep 21 (20.0 m/s) done
+  EIRP   0 dBm  dep 22 ( 5.0 m/s) done
+  EIRP   0 dBm  dep 23 ( 7.5 m/s) done
+  EIRP   0 dBm  dep 24 (10.0 m/s) done
+  EIRP  10 dBm  dep  1 ( 5.0 m/s) done
+  EIRP  10 dBm  dep  2 ( 7.5 m/s) done
+  EIRP  10 dBm  dep  3 (10.0 m/s) done
+  EIRP  10 dBm  dep  4 (12.5 m/s) done
+  EIRP  10 dBm  dep  5 (15.0 m/s) done
+  EIRP  10 dBm  dep  6 (17.5 m/s) done
+  EIRP  10 dBm  dep  7 (20.0 m/s) done
+  EIRP  10 dBm  dep  8 ( 5.0 m/s) done
+  EIRP  10 dBm  dep  9 ( 7.5 m/s) done
+  EIRP  10 dBm  dep 10 (10.0 m/s) done
+  EIRP  10 dBm  dep 11 (12.5 m/s) done
+  EIRP  10 dBm  dep 12 (15.0 m/s) done
+  EIRP  10 dBm  dep 13 (17.5 m/s) done
+  EIRP  10 dBm  dep 14 (20.0 m/s) done
+  EIRP  10 dBm  dep 15 ( 5.0 m/s) done
+  EIRP  10 dBm  dep 16 ( 7.5 m/s) done
+  EIRP  10 dBm  dep 17 (10.0 m/s) done
+  EIRP  10 dBm  dep 18 (12.5 m/s) done
+  EIRP  10 dBm  dep 19 (15.0 m/s) done
+  EIRP  10 dBm  dep 20 (17.5 m/s) done
+  EIRP  10 dBm  dep 21 (20.0 m/s) done
+  EIRP  10 dBm  dep 22 ( 5.0 m/s) done
+  EIRP  10 dBm  dep 23 ( 7.5 m/s) done
+  EIRP  10 dBm  dep 24 (10.0 m/s) done
+  EIRP  20 dBm  dep  1 ( 5.0 m/s) done
+  EIRP  20 dBm  dep  2 ( 7.5 m/s) done
+  EIRP  20 dBm  dep  3 (10.0 m/s) done
+  EIRP  20 dBm  dep  4 (12.5 m/s) done
+  EIRP  20 dBm  dep  5 (15.0 m/s) done
+  EIRP  20 dBm  dep  6 (17.5 m/s) done
+  EIRP  20 dBm  dep  7 (20.0 m/s) done
+  EIRP  20 dBm  dep  8 ( 5.0 m/s) done
+  EIRP  20 dBm  dep  9 ( 7.5 m/s) done
+  EIRP  20 dBm  dep 10 (10.0 m/s) done
+  EIRP  20 dBm  dep 11 (12.5 m/s) done
+  EIRP  20 dBm  dep 12 (15.0 m/s) done
+  EIRP  20 dBm  dep 13 (17.5 m/s) done
+  EIRP  20 dBm  dep 14 (20.0 m/s) done
+  EIRP  20 dBm  dep 15 ( 5.0 m/s) done
+  EIRP  20 dBm  dep 16 ( 7.5 m/s) done
+  EIRP  20 dBm  dep 17 (10.0 m/s) done
+  EIRP  20 dBm  dep 18 (12.5 m/s) done
+  EIRP  20 dBm  dep 19 (15.0 m/s) done
+  EIRP  20 dBm  dep 20 (17.5 m/s) done
+  EIRP  20 dBm  dep 21 (20.0 m/s) done
+  EIRP  20 dBm  dep 22 ( 5.0 m/s) done
+  EIRP  20 dBm  dep 23 ( 7.5 m/s) done
+  EIRP  20 dBm  dep 24 (10.0 m/s) done
+  EIRP  30 dBm  dep  1 ( 5.0 m/s) done
+  EIRP  30 dBm  dep  2 ( 7.5 m/s) done
+  EIRP  30 dBm  dep  3 (10.0 m/s) done
+  EIRP  30 dBm  dep  4 (12.5 m/s) done
+  EIRP  30 dBm  dep  5 (15.0 m/s) done
+  EIRP  30 dBm  dep  6 (17.5 m/s) done
+  EIRP  30 dBm  dep  7 (20.0 m/s) done
+  EIRP  30 dBm  dep  8 ( 5.0 m/s) done
+  EIRP  30 dBm  dep  9 ( 7.5 m/s) done
+  EIRP  30 dBm  dep 10 (10.0 m/s) done
+  EIRP  30 dBm  dep 11 (12.5 m/s) done
+  EIRP  30 dBm  dep 12 (15.0 m/s) done
+  EIRP  30 dBm  dep 13 (17.5 m/s) done
+  EIRP  30 dBm  dep 14 (20.0 m/s) done
+  EIRP  30 dBm  dep 15 ( 5.0 m/s) done
+  EIRP  30 dBm  dep 16 ( 7.5 m/s) done
+  EIRP  30 dBm  dep 17 (10.0 m/s) done
+  EIRP  30 dBm  dep 18 (12.5 m/s) done
+  EIRP  30 dBm  dep 19 (15.0 m/s) done
+  EIRP  30 dBm  dep 20 (17.5 m/s) done
+  EIRP  30 dBm  dep 21 (20.0 m/s) done
+  EIRP  30 dBm  dep 22 ( 5.0 m/s) done
+  EIRP  30 dBm  dep 23 ( 7.5 m/s) done
+  EIRP  30 dBm  dep 24 (10.0 m/s) done
+  EIRP  40 dBm  dep  1 ( 5.0 m/s) done
+  EIRP  40 dBm  dep  2 ( 7.5 m/s) done
+  EIRP  40 dBm  dep  3 (10.0 m/s) done
+  EIRP  40 dBm  dep  4 (12.5 m/s) done
+  EIRP  40 dBm  dep  5 (15.0 m/s) done
+  EIRP  40 dBm  dep  6 (17.5 m/s) done
+  EIRP  40 dBm  dep  7 (20.0 m/s) done
+  EIRP  40 dBm  dep  8 ( 5.0 m/s) done
+  EIRP  40 dBm  dep  9 ( 7.5 m/s) done
+  EIRP  40 dBm  dep 10 (10.0 m/s) done
+  EIRP  40 dBm  dep 11 (12.5 m/s) done
+  EIRP  40 dBm  dep 12 (15.0 m/s) done
+  EIRP  40 dBm  dep 13 (17.5 m/s) done
+  EIRP  40 dBm  dep 14 (20.0 m/s) done
+  EIRP  40 dBm  dep 15 ( 5.0 m/s) done
+  EIRP  40 dBm  dep 16 ( 7.5 m/s) done
+  EIRP  40 dBm  dep 17 (10.0 m/s) done
+  EIRP  40 dBm  dep 18 (12.5 m/s) done
+  EIRP  40 dBm  dep 19 (15.0 m/s) done
+  EIRP  40 dBm  dep 20 (17.5 m/s) done
+  EIRP  40 dBm  dep 21 (20.0 m/s) done
+  EIRP  40 dBm  dep 22 ( 5.0 m/s) done
+  EIRP  40 dBm  dep 23 ( 7.5 m/s) done
+  EIRP  40 dBm  dep 24 (10.0 m/s) done
+
+ MOBILE ADVERSARY vs EIRP (escape-denial RLF %, cluster 95% CI; jammer 15 m/s)
+
+  EIRP   0 dBm | in-footprint 0.0% of time | escape-need 88.8% | window-overlap 0.0% of crossers
+     A clean/clean        : pop   0.0 [0.0,0.0]   cond   0.0 [0.0,0.0]
+     B serv-only          : pop   0.0 [0.0,0.0]   cond   0.0 [0.0,0.0]
+     C tgt-only           : pop   0.0 [0.0,0.0]   cond   0.0 [0.0,0.0]
+     D both (undef)       : pop   0.0 [0.0,0.0]   cond   0.0 [0.0,0.0]
+     D+def (OLD RA-BRAHC) : pop   0.0 [0.0,0.0]   cond   0.0 [0.0,0.0]
+     D-B +0.0 pp (escape-denial isolation) | OLD-defence D 0.0 -> 0.0% (+0.0 pp)
+
+  EIRP  10 dBm | in-footprint 0.0% of time | escape-need 91.0% | window-overlap 0.0% of crossers
+     A clean/clean        : pop   0.0 [0.0,0.0]   cond   0.0 [0.0,0.0]
+     B serv-only          : pop   0.0 [0.0,0.0]   cond   0.0 [0.0,0.0]
+     C tgt-only           : pop   0.0 [0.0,0.0]   cond   0.0 [0.0,0.0]
+     D both (undef)       : pop   0.0 [0.0,0.0]   cond   0.0 [0.0,0.0]
+     D+def (OLD RA-BRAHC) : pop   0.0 [0.0,0.0]   cond   0.0 [0.0,0.0]
+     D-B +0.0 pp (escape-denial isolation) | OLD-defence D 0.0 -> 0.0% (+0.0 pp)
+
+  EIRP  20 dBm | in-footprint 0.0% of time | escape-need 88.1% | window-overlap 0.3% of crossers
+     A clean/clean        : pop   0.2 [0.0,1.0]   cond   0.2 [0.0,1.0]
+     B serv-only          : pop   0.2 [0.0,1.0]   cond   0.2 [0.0,1.1]
+     C tgt-only           : pop   0.2 [0.0,0.8]   cond   0.2 [0.0,1.2]
+     D both (undef)       : pop   0.4 [0.0,1.5]   cond   0.5 [0.0,1.7]
+     D+def (OLD RA-BRAHC) : pop   0.2 [0.0,1.0]   cond   0.2 [0.0,1.0]
+     D-B +0.2 pp (escape-denial isolation) | OLD-defence D 0.4 -> 0.2% (-0.2 pp)
+
+  EIRP  30 dBm | in-footprint 0.1% of time | escape-need 89.4% | window-overlap 0.0% of crossers
+     A clean/clean        : pop   0.0 [0.0,0.0]   cond   0.0 [0.0,0.0]
+     B serv-only          : pop   0.2 [0.0,1.0]   cond   0.2 [0.0,1.0]
+     C tgt-only           : pop   0.0 [0.0,0.0]   cond   0.0 [0.0,0.0]
+     D both (undef)       : pop   0.2 [0.0,0.8]   cond   0.2 [0.0,1.2]
+     D+def (OLD RA-BRAHC) : pop   0.2 [0.0,0.8]   cond   0.2 [0.0,1.1]
+     D-B +0.0 pp (escape-denial isolation) | OLD-defence D 0.2 -> 0.2% (+0.0 pp)
+
+  EIRP  40 dBm | in-footprint 0.1% of time | escape-need 90.6% | window-overlap 0.0% of crossers
+     A clean/clean        : pop   0.0 [0.0,0.0]   cond   0.0 [0.0,0.0]
+     B serv-only          : pop   1.0 [0.0,2.5]   cond   0.9 [0.0,2.3]
+     C tgt-only           : pop   0.0 [0.0,0.0]   cond   0.0 [0.0,0.0]
+     D both (undef)       : pop   1.0 [0.0,2.5]   cond   0.9 [0.0,2.3]
+     D+def (OLD RA-BRAHC) : pop   1.0 [0.0,2.5]   cond   0.9 [0.0,2.3]
+     D-B +0.0 pp (escape-denial isolation) | OLD-defence D 1.0 -> 1.0% (+0.0 pp)
+
+ Read: one roaming finite-footprint jammer. Population RLF should rise with EIRP (wider footprint =
+ more reach) and track the window-overlap fraction (pursuit geometry: denial needs the footprint to cover
+ the escape window). Contrast with exp100 (every UE jammed): a single mobile emitter trades reach for
+ mobility. Where OLD-defence D+def stays high, reactive VTS is failing against the moving footprint ->
+ motivates the pre-position+detect defence. Saved EXP101.
+[exp101] OK (481.4s) -> 1/1 csv
+
+[exp102] seed=20261205 ...
+EXP-102 victim-tracking | 24 dep x 20 UEs | EIRP 30 dBm | standoff [20   30   50  100] m | EPRE 10%
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep  1 ( 5.0 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep  2 ( 7.5 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep  3 (10.0 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep  4 (12.5 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep  5 (15.0 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep  6 (17.5 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep  7 (20.0 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep  8 ( 5.0 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep  9 ( 7.5 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 10 (10.0 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 11 (12.5 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 12 (15.0 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 13 (17.5 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 14 (20.0 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 15 ( 5.0 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 16 ( 7.5 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 17 (10.0 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 18 (12.5 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 19 (15.0 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 20 (17.5 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 21 (20.0 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 22 ( 5.0 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 23 ( 7.5 m/s) done
+  standoff  20 m (P_v NR -45.0 / LTE -44.8 dBm)  dep 24 (10.0 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep  1 ( 5.0 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep  2 ( 7.5 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep  3 (10.0 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep  4 (12.5 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep  5 (15.0 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep  6 (17.5 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep  7 (20.0 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep  8 ( 5.0 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep  9 ( 7.5 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 10 (10.0 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 11 (12.5 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 12 (15.0 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 13 (17.5 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 14 (20.0 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 15 ( 5.0 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 16 ( 7.5 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 17 (10.0 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 18 (12.5 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 19 (15.0 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 20 (17.5 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 21 (20.0 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 22 ( 5.0 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 23 ( 7.5 m/s) done
+  standoff  30 m (P_v NR -52.1 / LTE -51.8 dBm)  dep 24 (10.0 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep  1 ( 5.0 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep  2 ( 7.5 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep  3 (10.0 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep  4 (12.5 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep  5 (15.0 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep  6 (17.5 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep  7 (20.0 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep  8 ( 5.0 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep  9 ( 7.5 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 10 (10.0 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 11 (12.5 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 12 (15.0 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 13 (17.5 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 14 (20.0 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 15 ( 5.0 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 16 ( 7.5 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 17 (10.0 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 18 (12.5 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 19 (15.0 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 20 (17.5 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 21 (20.0 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 22 ( 5.0 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 23 ( 7.5 m/s) done
+  standoff  50 m (P_v NR -61.0 / LTE -60.7 dBm)  dep 24 (10.0 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep  1 ( 5.0 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep  2 ( 7.5 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep  3 (10.0 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep  4 (12.5 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep  5 (15.0 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep  6 (17.5 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep  7 (20.0 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep  8 ( 5.0 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep  9 ( 7.5 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 10 (10.0 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 11 (12.5 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 12 (15.0 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 13 (17.5 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 14 (20.0 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 15 ( 5.0 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 16 ( 7.5 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 17 (10.0 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 18 (12.5 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 19 (15.0 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 20 (17.5 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 21 (20.0 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 22 ( 5.0 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 23 ( 7.5 m/s) done
+  standoff 100 m (P_v NR -73.0 / LTE -72.7 dBm)  dep 24 (10.0 m/s) done
+
+ VICTIM-TRACKING (per-victim escape-denial RLF %, cluster 95% CI; EIRP 30 dBm)
+
+  standoff  20 m | P_v = -45.0 dBm (NR) / -44.8 dBm (LTE)
+     A clean/clean        :   0.0 [0.0,0.0]
+     B serv-only          :  21.5 [14.8,28.3]
+     C tgt-only           :   5.0 [2.3,8.5]
+     D both (tracked)     :  87.3 [82.9,91.5]
+     D+def (OLD RA-BRAHC) :  87.3 [82.7,91.7]
+     D-B +65.8 pp | OLD-defence D 87.3 -> 87.3% [82.7,91.7] (+0.0 pp)
+
+  standoff  30 m | P_v = -52.1 dBm (NR) / -51.8 dBm (LTE)
+     A clean/clean        :   0.0 [0.0,0.0]
+     B serv-only          :   0.2 [0.0,1.0]
+     C tgt-only           :   4.2 [1.7,7.1]
+     D both (tracked)     :   8.5 [4.4,13.4]
+     D+def (OLD RA-BRAHC) :   8.8 [4.6,13.8]
+     D-B +8.3 pp | OLD-defence D 8.5 -> 8.8% [4.4,13.5] (+0.2 pp)
+
+  standoff  50 m | P_v = -61.0 dBm (NR) / -60.7 dBm (LTE)
+     A clean/clean        :   0.0 [0.0,0.0]
+     B serv-only          :   0.0 [0.0,0.0]
+     C tgt-only           :   2.9 [1.0,5.2]
+     D both (tracked)     :   2.9 [0.8,5.4]
+     D+def (OLD RA-BRAHC) :   4.2 [1.7,7.3]
+     D-B +2.9 pp | OLD-defence D 2.9 -> 4.2% [1.7,7.1] (+1.2 pp)
+
+  standoff 100 m | P_v = -73.0 dBm (NR) / -72.7 dBm (LTE)
+     A clean/clean        :   0.0 [0.0,0.0]
+     B serv-only          :   0.0 [0.0,0.0]
+     C tgt-only           :   0.0 [0.0,0.0]
+     D both (tracked)     :   0.0 [0.0,0.0]
+     D+def (OLD RA-BRAHC) :   0.0 [0.0,0.0]
+     D-B +0.0 pp | OLD-defence D 0.0 -> 0.0% [0.0,0.0] (+0.0 pp)
+
+ Read: the headline mobile threat. A tracker holds P_v at the victim for the whole pass, so escape
+ denial (D) is potent and rises as standoff shrinks. The KEY result is D+def: the OLD RA-BRAHC, given only
+ same-band targets (all jammed because the emitter is at the receiver), should STAY HIGH -- reactive target
+ selection cannot beat a tracker. That is the gap the pre-position+detect defence must close. Saved EXP102.
+[exp102] OK (206.0s) -> 1/1 csv
+
+----- KEYSTONE -----
+
+[exp120] seed=20261206 ...
+EXP-120 B2 leg decomposition | 24 dep x 20 UEs | P_v(NR) -45.0 / P_v(LTE) -44.8 dBm | 4 combos x {SINR-B2,RSRP-B2}
+  dep  1 done
+  dep  2 done
+  dep  3 done
+  dep  4 done
+  dep  5 done
+  dep  6 done
+  dep  7 done
+  dep  8 done
+  dep  9 done
+  dep 10 done
+  dep 11 done
+  dep 12 done
+  dep 13 done
+  dep 14 done
+  dep 15 done
+  dep 16 done
+  dep 17 done
+  dep 18 done
+  dep 19 done
+  dep 20 done
+  dep 21 done
+  dep 22 done
+  dep 23 done
+  dep 24 done
+
+ B2 LEG DECOMPOSITION (median leg-shift vs clean, + >0 = delayed / <0 = EARLIER; premature % cluster-CI)
+   trigger  | interf   | d serv-leg (s) | d nbr-leg (s)   | premature %   
+   SINR-B2  | neither  |         +0.00 |          +0.00 |   0.0 [ 0.0, 0.0]
+   SINR-B2  | serv-NR  |        -42.28 |          +0.00 |  55.0 [48.1,61.6]
+   SINR-B2  | tgt-LTE  |         +0.00 |            NaN |   0.0 [ 0.0, 0.0]
+   SINR-B2  | both     |        -42.28 |            NaN |   0.0 [ 0.0, 0.0]
+   RSRP-B2  | neither  |         +0.00 |          +0.00 |   0.0 [ 0.0, 0.0]
+   RSRP-B2  | serv-NR  |         +0.00 |          +0.00 |   0.0 [ 0.0, 0.0]
+   RSRP-B2  | tgt-LTE  |         +0.00 |          +0.00 |   0.0 [ 0.0, 0.0]
+   RSRP-B2  | both     |         +0.00 |          +0.00 |   0.0 [ 0.0, 0.0]
+
+ Read: for RSRP-B2 the serving leg only DELAYS under serving jamming (d>=0) and the neighbour leg
+ only ADVANCES under target jamming (d<=0), but whole-event premature stays ~0 in ALL four combos because
+ B2 is an AND of the two legs and they never co-advance. For SINR-B2 the serving leg advances under
+ serving jamming -> premature > 0. So the immunity is a SERVING-LEG + AND-structure property, stated
+ conditionally (NR-only or both-band interference, calibrated target leg), not an unconditional theorem.
+ Saved EXP120.
+[exp120] OK (66.8s) -> 1/1 csv
+
+[exp112] seed=20261207 ...
+EXP-112 TTT sweep | 24 dep x 20 UEs | tracker P_v -45.0 dBm | TTT enum (ms): 0    40    64    80   100   128   160   256   320   480   512   640  1024  1280  2560  5120
+  dep  1 ( 5.0 m/s) done
+  dep  2 ( 7.5 m/s) done
+  dep  3 (10.0 m/s) done
+  dep  4 (12.5 m/s) done
+  dep  5 (15.0 m/s) done
+  dep  6 (17.5 m/s) done
+  dep  7 (20.0 m/s) done
+  dep  8 ( 5.0 m/s) done
+  dep  9 ( 7.5 m/s) done
+  dep 10 (10.0 m/s) done
+  dep 11 (12.5 m/s) done
+  dep 12 (15.0 m/s) done
+  dep 13 (17.5 m/s) done
+  dep 14 (20.0 m/s) done
+  dep 15 ( 5.0 m/s) done
+  dep 16 ( 7.5 m/s) done
+  dep 17 (10.0 m/s) done
+  dep 18 (12.5 m/s) done
+  dep 19 (15.0 m/s) done
+  dep 20 (17.5 m/s) done
+  dep 21 (20.0 m/s) done
+  dep 22 ( 5.0 m/s) done
+  dep 23 ( 7.5 m/s) done
+  dep 24 (10.0 m/s) done
+
+ PREMATURE-HO vs TTT (cluster 95% CI; tracker P_v -45.0 dBm)
+   TTT (ms)  | SINR-B2 premature %  | RSRP-B2 premature %  | clean HO fires %
+         0  |  68.3 [62.2,74.4]      |   0.0 [0.0,0.0]      |  89.2
+        40  |  68.3 [62.1,74.4]      |   0.0 [0.0,0.0]      |  89.2
+        64  |  66.9 [60.4,72.7]      |   0.0 [0.0,0.0]      |  89.0
+        80  |  66.9 [60.8,72.7]      |   0.0 [0.0,0.0]      |  89.0
+       100  |  64.0 [57.7,69.8]      |   0.0 [0.0,0.0]      |  88.3
+       128  |  64.0 [57.3,69.9]      |   0.0 [0.0,0.0]      |  88.3
+       160  |  62.7 [56.0,69.0]      |   0.0 [0.0,0.0]      |  88.1
+       256  |  61.0 [54.6,67.3]      |   0.0 [0.0,0.0]      |  85.8
+       320  |  61.0 [54.2,67.5]      |   0.0 [0.0,0.0]      |  84.4
+       480  |  56.9 [50.8,62.9]      |   0.0 [0.0,0.0]      |  80.4
+       512  |  56.0 [49.8,62.5]      |   0.0 [0.0,0.0]      |  79.6
+       640  |  52.9 [46.0,59.8]      |   0.0 [0.0,0.0]      |  74.8
+      1024  |  38.1 [31.9,44.6]      |   0.0 [0.0,0.0]      |  60.0
+      1280  |  34.0 [28.3,39.8]      |   0.0 [0.0,0.0]      |  52.1
+      2560  |  11.2 [7.1,15.5]      |   0.0 [0.0,0.0]      |  26.2
+      5120  |   5.0 [2.3,8.3]      |   0.0 [0.0,0.0]      |  15.6
+
+ Read: across the whole 3GPP TTT enum, the SINR-B2 baseline stays premature-attackable while the
+ biased RSRP-B2 stays ~0% -- RTI immunity is TTT-independent (sign-definite bias). Larger TTT also delays
+ the legitimate HO (clean-HO column), the standard responsiveness cost. Saved EXP112.
+[exp112] OK (41.6s) -> 1/1 csv
+
+[exp119] seed=20261208 ...
+EXP-119 strength dose-response | 24 dep x 20 UEs | tracker standoff 20 m | EIRP [-10   0  10  20  23  30  40  50] dBm (op=30)
+  (no attack baseline) done
+  EIRP   -10 dBm (P_v -85.0) done
+  EIRP    +0 dBm (P_v -75.0) done
+  EIRP   +10 dBm (P_v -65.0) done
+  EIRP   +20 dBm (P_v -55.0) done
+  EIRP   +23 dBm (P_v -52.0) done
+  EIRP   +30 dBm (P_v -45.0) done
+  EIRP   +40 dBm (P_v -35.0) done
+  EIRP   +50 dBm (P_v -25.0) done
+
+ ATTACK-STRENGTH DOSE-RESPONSE (tracker, standoff 20 m; cluster 95% CI; 10% EPRE)
+   EIRP(dBm)  | P_v(NR)  | premat SINR-B2 % | premat RSRP-B2 % | escape-denial RLF % | ICM-detect %
+   (none)     |    --    |          0.0   |          0.0   |            6.7     |       0.0  <= no-attack baseline
+     -10      |  -85.0   |          1.0   |          0.0   |            4.0     |       0.0
+      +0      |  -75.0   |         16.5   |          0.0   |            5.8     |       0.0
+     +10      |  -65.0   |         82.9   |          0.0   |            4.8     |       0.0
+     +20      |  -55.0   |         90.0   |          0.0   |           10.8     |      99.0
+     +23      |  -52.0   |         90.2   |          0.0   |           12.9     |      99.8
+     +30      |  -45.0   |         64.4   |          0.0   |           82.9     |     100.0  <= operating point
+     +40      |  -35.0   |          2.5   |          0.0   |          100.0     |     100.0
+     +50      |  -25.0   |          0.0   |          0.2   |          100.0     |     100.0
+
+ Read: as attacker strength rises, premature SINR-B2 and escape-denial RLF climb (the dose-response),
+ while premature RSRP-B2 stays ~0 at EVERY strength (keystone immunity is strength-independent) and
+ ICM-detect also climbs -- a louder attacker does more damage but is MORE detectable, with no quiet-and-
+ effective operating point. 30 dBm (1 W, commodity) is a modest point already in the strong regime. Saved EXP119.
+[exp119] OK (454.9s) -> 1/1 csv
+
+----- MECHANISM -----
+
+[exp106] seed=20261209 ...
+EXP-106 premature + delayed under tracker | 24 dep x 20 UEs | EIRP 30 dBm | standoff [20  30  50] m
+  standoff  20 m (P_v NR -45.0)  dep  1 ( 5.0 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep  2 ( 7.5 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep  3 (10.0 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep  4 (12.5 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep  5 (15.0 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep  6 (17.5 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep  7 (20.0 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep  8 ( 5.0 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep  9 ( 7.5 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 10 (10.0 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 11 (12.5 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 12 (15.0 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 13 (17.5 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 14 (20.0 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 15 ( 5.0 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 16 ( 7.5 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 17 (10.0 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 18 (12.5 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 19 (15.0 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 20 (17.5 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 21 (20.0 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 22 ( 5.0 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 23 ( 7.5 m/s) done
+  standoff  20 m (P_v NR -45.0)  dep 24 (10.0 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep  1 ( 5.0 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep  2 ( 7.5 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep  3 (10.0 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep  4 (12.5 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep  5 (15.0 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep  6 (17.5 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep  7 (20.0 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep  8 ( 5.0 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep  9 ( 7.5 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 10 (10.0 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 11 (12.5 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 12 (15.0 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 13 (17.5 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 14 (20.0 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 15 ( 5.0 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 16 ( 7.5 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 17 (10.0 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 18 (12.5 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 19 (15.0 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 20 (17.5 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 21 (20.0 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 22 ( 5.0 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 23 ( 7.5 m/s) done
+  standoff  30 m (P_v NR -52.1)  dep 24 (10.0 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep  1 ( 5.0 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep  2 ( 7.5 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep  3 (10.0 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep  4 (12.5 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep  5 (15.0 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep  6 (17.5 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep  7 (20.0 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep  8 ( 5.0 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep  9 ( 7.5 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 10 (10.0 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 11 (12.5 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 12 (15.0 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 13 (17.5 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 14 (20.0 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 15 ( 5.0 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 16 ( 7.5 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 17 (10.0 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 18 (12.5 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 19 (15.0 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 20 (17.5 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 21 (20.0 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 22 ( 5.0 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 23 ( 7.5 m/s) done
+  standoff  50 m (P_v NR -61.0)  dep 24 (10.0 m/s) done
+
+ PREMATURE + DELAYED HO under the tracker (cluster 95% CI; EIRP 30 dBm)
+
+  standoff  20 m | P_v = -45.0 dBm (NR) / -44.8 dBm (LTE)
+   PREMATURE-HO rate : baseline (SINR-B2)  60.2% [54.1,66.5]  ->  defended (RSRP-B2)   0.0% [0.0,0.0]
+   ESCAPE DELAY      : baseline median    NaN ms, never-fires 100.0%  ->  defended median    0 ms, never  0.0%
+
+  standoff  30 m | P_v = -52.1 dBm (NR) / -51.8 dBm (LTE)
+   PREMATURE-HO rate : baseline (SINR-B2)  90.0% [85.2,94.4]  ->  defended (RSRP-B2)   0.0% [0.0,0.0]
+   ESCAPE DELAY      : baseline median    NaN ms, never-fires 100.0%  ->  defended median    0 ms, never  0.0%
+
+  standoff  50 m | P_v = -61.0 dBm (NR) / -60.7 dBm (LTE)
+   PREMATURE-HO rate : baseline (SINR-B2)  90.8% [86.1,95.0]  ->  defended (RSRP-B2)   0.0% [0.0,0.0]
+   ESCAPE DELAY      : baseline median  54180 ms, never-fires 96.8%  ->  defended median    0 ms, never  0.0%
+
+ Read: under the tracker, the SINR-B2 baseline fires PREMATURELY (M1) and the RSRP-B2 (F0) defence
+ resists it (RSRP is attack-invariant); the same-band escape is DELAYED/suppressed (M2) while the
+ pre-positioned frequency-diverse leg fires on time. Both timing attacks, under the moving adversary,
+ with their defence. Saved EXP106.
+[exp106] OK (132.8s) -> 1/1 csv
+
+[exp72] seed=20261210 ...
+EXP-72 escape-denial STAGES | 24 dep x 25 UEs | reactive(SINR-B2) vs integrated RA-BRAHC(F0+A2+A3)
+  dep  1 done
+  dep  2 done
+  dep  3 done
+  dep  4 done
+  dep  5 done
+  dep  6 done
+  dep  7 done
+  dep  8 done
+  dep  9 done
+  dep 10 done
+  dep 11 done
+  dep 12 done
+  dep 13 done
+  dep 14 done
+  dep 15 done
+  dep 16 done
+  dep 17 done
+  dep 18 done
+  dep 19 done
+  dep 20 done
+  dep 21 done
+  dep 22 done
+  dep 23 done
+  dep 24 done
+
+ Escape-denial outcome by STAGE (cluster 95% CI)
+  stage        | reactive (SINR-B2)      | integrated (F0+A2+A3)
+  SUPPRESSED   |  34.2% [28.5,40.2]        |   7.0% [4.5,9.8]
+  ACCESS_FAIL  |   0.0% [0.0,0.0]        |   0.0% [0.0,0.0]
+  RLF          |  65.8% [60.2,71.4]        |  14.3% [10.3,18.7]
+  SUCCESS      |   0.0% [0.0,0.0]        |  78.7% [74.0,83.2]
+
+ PAIRED reactive-minus-integrated RLF: +51.5 pp [+47.3, +55.8] (deployment-level)
+
+ Read: reactive (SINR-B2) loses UEs at the SUPPRESSION stage (B2 denied) and then to RLF; the integrated
+ controller removes suppression via F0 (B2 fires on RSRP) and converts access-fail/RLF into SUCCESS via A2/A3
+ multi-target -- WHEN a clean alternate exists (the §38 limit). Report all four stages separately; the paired
+ RLF difference is the headline contrast. Saved EXP72.
+[exp72] OK (40.8s) -> 1/1 csv
+
+[exp48] seed=20261211 ...
+EXP-48 RLF 2x2 | 24 dep x 30 UEs | serving jam -50 | target jam -50 (sustained)
+  dep 1 (10.0 m/s) done
+  dep 2 (12.5 m/s) done
+  dep 3 (15.0 m/s) done
+  dep 4 (17.5 m/s) done
+  dep 5 (20.0 m/s) done
+  dep 6 (15.0 m/s) done
+  dep 7 (10.0 m/s) done
+  dep 8 (12.5 m/s) done
+  dep 9 (15.0 m/s) done
+  dep 10 (17.5 m/s) done
+  dep 11 (20.0 m/s) done
+  dep 12 (15.0 m/s) done
+  dep 13 (10.0 m/s) done
+  dep 14 (12.5 m/s) done
+  dep 15 (15.0 m/s) done
+  dep 16 (17.5 m/s) done
+  dep 17 (20.0 m/s) done
+  dep 18 (15.0 m/s) done
+  dep 19 (10.0 m/s) done
+  dep 20 (12.5 m/s) done
+  dep 21 (15.0 m/s) done
+  dep 22 (17.5 m/s) done
+  dep 23 (20.0 m/s) done
+  dep 24 (15.0 m/s) done
+
+ RLF 2x2 (n=720 UEs, 24 deployments; cluster-bootstrap 95% CI)
+   (A) serving CLEAN  / target CLEAN   :   0.0% [0.0, 0.0]
+   (B) serving JAMMED / target CLEAN   :   0.0% [0.0, 0.0]
+   (C) serving CLEAN  / target JAMMED  :  64.9% [59.4, 70.8]
+   (D) serving JAMMED / target JAMMED  : 100.0% [100.0, 100.0]
+
+  escape-denial effect (D - B): +100.0 pp  [does target jamming add RLF beyond serving-only?]
+  VERDICT: target interference MATTERS -- both-link RLF CI (100.0) exceeds serving-only CI (0.0).
+           RLF is caused by DENYING THE ESCAPE, not by serving-link power alone.
+
+ Read: the honest test of the two-sided RLF claim. (B) serving-only should be LOW (the UE escapes to
+ clean LTE); (C) target-only should be ~0 (healthy serving stays); (D) both-link high. If (D) >> (B) the
+ contribution holds: target interference causes RLF by blocking the escape. If (B) is already high, the
+ two-sided claim fails and must be dropped. RLM N310/N311 not modelled (serving-death abstraction). Saved EXP48.
+[exp48] OK (52.4s) -> 1/1 csv
+
+[exp105] seed=20261212 ...
+EXP-105 ping-pong taxonomy (v5) | 24 dep x 20 UEs | jam -50 dBm | intra+inter x ABA/ABC
+  dep  1 ( 5.0 m/s) done
+  dep  2 ( 7.5 m/s) done
+  dep  3 (10.0 m/s) done
+  dep  4 (12.5 m/s) done
+  dep  5 (15.0 m/s) done
+  dep  6 (17.5 m/s) done
+  dep  7 (20.0 m/s) done
+  dep  8 ( 5.0 m/s) done
+  dep  9 ( 7.5 m/s) done
+  dep 10 (10.0 m/s) done
+  dep 11 (12.5 m/s) done
+  dep 12 (15.0 m/s) done
+  dep 13 (17.5 m/s) done
+  dep 14 (20.0 m/s) done
+  dep 15 ( 5.0 m/s) done
+  dep 16 ( 7.5 m/s) done
+  dep 17 (10.0 m/s) done
+  dep 18 (12.5 m/s) done
+  dep 19 (15.0 m/s) done
+  dep 20 (17.5 m/s) done
+  dep 21 (20.0 m/s) done
+  dep 22 ( 5.0 m/s) done
+  dep 23 ( 7.5 m/s) done
+  dep 24 (10.0 m/s) done
+
+ PING-PONG TAXONOMY (mean cycles/UE, cluster 95% CI)
+   arm       | intraABA         intraABC         interABA         interABC         | TOTAL         
+   clean     |  0.00[0.00,0.00]   0.00[0.00,0.00]   0.00[0.00,0.00]   0.00[0.00,0.00] |  0.00[0.00,0.00]
+   attacked  |  1.13[0.91,1.36]   0.16[0.08,0.26]  64.75[62.88,66.54]   2.84[2.26,3.44] | 68.88[67.47,70.00]
+   defended  |  0.04[0.02,0.07]   0.00[0.00,0.01]  12.71[12.08,13.36]   0.27[0.18,0.38] | 13.02[12.43,13.60]
+
+ Read: clean ~ low in all four bins; attacked populates intra (NR-cell alternation) and inter
+ (NR<->LTE bounce) ping-pong; defended (B1 + longer MTS + larger A3 hysteresis) suppresses both. The
+ four-bin split is the taxonomy the paper reports. Saved EXP105.
+[exp105] OK (162.9s) -> 1/1 csv
+
+[exp107] seed=20261213 ...
+EXP-107 ping-pong under the PHYSICAL mobile jammer | 24 dep x 20 UEs | standoff 20 m (P_v NR -45.0 / LTE -44.8 dBm)
+  dep  1 ( 5.0 m/s) done
+  dep  2 ( 7.5 m/s) done
+  dep  3 (10.0 m/s) done
+  dep  4 (12.5 m/s) done
+  dep  5 (15.0 m/s) done
+  dep  6 (17.5 m/s) done
+  dep  7 (20.0 m/s) done
+  dep  8 ( 5.0 m/s) done
+  dep  9 ( 7.5 m/s) done
+  dep 10 (10.0 m/s) done
+  dep 11 (12.5 m/s) done
+  dep 12 (15.0 m/s) done
+  dep 13 (17.5 m/s) done
+  dep 14 (20.0 m/s) done
+  dep 15 ( 5.0 m/s) done
+  dep 16 ( 7.5 m/s) done
+  dep 17 (10.0 m/s) done
+  dep 18 (12.5 m/s) done
+  dep 19 (15.0 m/s) done
+  dep 20 (17.5 m/s) done
+  dep 21 (20.0 m/s) done
+  dep 22 ( 5.0 m/s) done
+  dep 23 ( 7.5 m/s) done
+  dep 24 (10.0 m/s) done
+
+ PING-PONG under the mobile jammer (mean cycles/UE, cluster 95% CI)
+   arm       | intraABA        intraABC        interABA        interABC        | INTRA tot    INTER tot   
+   clean     | 0.00[0.00,0.00] 0.00[0.00,0.00] 0.00[0.00,0.00] 0.00[0.00,0.00] | 0.00[0.00,0.00] 0.00[0.00,0.00]
+   attacked  | 0.00[0.00,0.00] 0.00[0.00,0.01] 70.07[69.05,71.02] 0.84[0.57,1.15] | 0.00[0.00,0.01] 70.91[70.11,71.61]
+   defended  | 0.01[0.00,0.02] 0.00[0.00,0.00] 12.72[12.08,13.34] 0.05[0.02,0.10] | 0.01[0.00,0.02] 12.78[12.16,13.38]
+
+ Read: under the PHYSICAL (uniform-NR) mobile jammer, INTRA-RAT ping-pong stays ~0 (same-band cell
+ ranking is attack-invariant -- the keystone), while INTER-RAT ping-pong is induced by the band
+ alternation and suppressed by the B1 + MTS + A3-hysteresis defence. This corrects exp105 (whose intra
+ bins needed an out-of-scope cell-side/overshadow jammer). Saved EXP107.
+[exp107] OK (169.4s) -> 1/1 csv
+
+----- INTEGRATED -----
+
+[exp71] seed=20261214 ...
+EXP-71 integrated comparison | 24 dep x 20 UEs | 4 arms x 3 mechanisms
+  dep  1 done
+  dep  2 done
+  dep  3 done
+  dep  4 done
+  dep  5 done
+  dep  6 done
+  dep  7 done
+  dep  8 done
+  dep  9 done
+  dep 10 done
+  dep 11 done
+  dep 12 done
+  dep 13 done
+  dep 14 done
+  dep 15 done
+  dep 16 done
+  dep 17 done
+  dep 18 done
+  dep 19 done
+  dep 20 done
+  dep 21 done
+  dep 22 done
+  dep 23 done
+  dep 24 done
+
+ INTEGRATED COMPARISON (cluster 95% CI)
+  mechanism (metric)      | clean-reactive       | attacked-reactive    | attacked-predictive  | attacked-defended    |
+  PREMATURE (unnec HO %)  |   0.0 [0.0,0.0]      |  51.0 [45.4,56.9]      |  51.0 [45.2,56.7]      |   6.7 [3.8,9.8]      |
+  ESCAPE-DENIAL (RLF %)   |  16.9 [12.0,22.7]      |  68.3 [61.5,75.0]      |  68.3 [61.3,75.0]      |  16.9 [12.1,22.3]      |
+  PING-PONG (cyc/UE)      |  0.00 [0.00,0.00]      | 15.39 [14.65,16.12]      | 15.39 [14.66,16.13]      |  0.81 [0.69,0.93]      |
+
+ Read: col2>>col1 (attack bites); col3~col2 (prediction does not move these failure rates -- its value is
+ HO-timing, exp59); col4->col1 (the measurement-aware defence closes each mechanism within its limits). One
+ frozen controller, three attacks, four arms. Saved EXP71.
+[exp71] OK (124.1s) -> 1/1 csv
+
+----- SCALE -----
+
+[exp124_defaultLoad] seed=20261215 ...
+EXP-124 crossed density x speed x mode | cluster 19 cells, area 0.450 km^2 => 42.2 cells/km^2
+   UE-density levels: 50 UE (111/km^2, 2.6/cell) 100 UE (222/km^2, 5.3/cell) 200 UE (444/km^2, 10.5/cell) 400 UE (888/km^2, 21.1/cell)
+   load mode: FIXED cellLoad=0.10 (count sweep = exposure; sweep cellLoad across runs for congestion)
+  static   speed  5 m/s done
+  static   speed 10 m/s done
+  static   speed 15 m/s done
+  static   speed 20 m/s done
+  roaming  speed  5 m/s done
+  roaming  speed 10 m/s done
+  roaming  speed 15 m/s done
+  roaming  speed 20 m/s done
+  tracking speed  5 m/s done
+  tracking speed 10 m/s done
+  tracking speed 15 m/s done
+  tracking speed 20 m/s done
+
+ CROSSED OUTCOMES -- outage proxy. per-UE: clean (congestion only) / attacked / ATTACK MARGIN = attacked-clean [95% CI]
+   mode     | spd   | Nue    | dens/km2 | clean%  | atk%     | ATTACK MARGIN % [CI] | atk-margin count | expo s
+   static   |     5 |     50 |      111 |    0.0 |    8.5 |   8.5 [  8.2,  8.8]    |   4.2 [ 4.1, 4.4] | 10.25
+   static   |     5 |    100 |      222 |    1.0 |    9.3 |   8.3 [  8.2,  8.5]    |   8.3 [ 8.2, 8.5] | 10.26
+   static   |     5 |    200 |      444 |    0.5 |    8.8 |   8.3 [  8.2,  8.4]    |  16.7 [16.5,16.8] | 10.15
+   static   |     5 |    400 |      888 |    1.1 |    9.3 |   8.3 [  8.2,  8.4]    |  33.2 [32.9,33.5] | 10.08
+   static   |    10 |     50 |      111 |    0.0 |    8.3 |   8.3 [  8.1,  8.7]    |   4.2 [ 4.0, 4.3] |  9.97
+   static   |    10 |    100 |      222 |    1.0 |    9.3 |   8.3 [  8.2,  8.5]    |   8.3 [ 8.2, 8.5] |  9.50
+   static   |    10 |    200 |      444 |    1.0 |    9.3 |   8.3 [  8.2,  8.4]    |  16.7 [16.5,16.8] |  9.65
+   static   |    10 |    400 |      888 |    1.0 |    9.3 |   8.3 [  8.3,  8.4]    |  33.3 [33.2,33.5] |  9.38
+   static   |    15 |     50 |      111 |   10.6 |   17.1 |   6.5 [  6.2,  6.8]    |   3.2 [ 3.1, 3.4] |  7.50
+   static   |    15 |    100 |      222 |   11.9 |   19.2 |   7.4 [  7.2,  7.6]    |   7.4 [ 7.2, 7.6] |  8.23
+   static   |    15 |    200 |      444 |   12.2 |   20.0 |   7.8 [  7.7,  7.9]    |  15.6 [15.4,15.8] |  8.65
+   static   |    15 |    400 |      888 |    9.6 |   17.2 |   7.6 [  7.6,  7.7]    |  30.5 [30.2,30.7] |  8.41
+   static   |    20 |     50 |      111 |   28.7 |   34.9 |   6.2 [  6.0,  6.4]    |   3.1 [ 3.0, 3.2] |  6.82
+   static   |    20 |    100 |      222 |   27.5 |   33.8 |   6.2 [  6.1,  6.4]    |   6.2 [ 6.1, 6.4] |  6.68
+   static   |    20 |    200 |      444 |   26.2 |   33.2 |   6.9 [  6.8,  7.0]    |  13.8 [13.7,14.0] |  7.23
+   static   |    20 |    400 |      888 |   25.5 |   32.8 |   7.3 [  7.3,  7.4]    |  29.2 [29.1,29.4] |  8.12
+   roaming  |     5 |     50 |      111 |    0.0 |    5.7 |   5.7 [  4.0,  7.5]    |   2.8 [ 2.0, 3.8] |  1.29
+   roaming  |     5 |    100 |      222 |    1.5 |    6.5 |   5.1 [  3.5,  6.7]    |   5.1 [ 3.5, 6.8] |  1.26
+   roaming  |     5 |    200 |      444 |    1.8 |    6.7 |   5.0 [  3.4,  6.6]    |   9.9 [ 6.8,13.2] |  1.26
+   roaming  |     5 |    400 |      888 |    1.0 |    5.9 |   4.9 [  3.4,  6.5]    |  19.6 [13.7,26.1] |  1.24
+   roaming  |    10 |     50 |      111 |    0.0 |    5.8 |   5.8 [  4.4,  7.3]    |   2.9 [ 2.2, 3.6] |  1.11
+   roaming  |    10 |    100 |      222 |    0.0 |    5.3 |   5.3 [  4.0,  6.6]    |   5.3 [ 4.0, 6.7] |  1.09
+   roaming  |    10 |    200 |      444 |    0.0 |    5.3 |   5.2 [  4.0,  6.6]    |  10.5 [ 7.9,13.2] |  1.09
+   roaming  |    10 |    400 |      888 |    0.8 |    6.0 |   5.2 [  3.9,  6.5]    |  20.9 [15.8,26.3] |  1.10
+   roaming  |    15 |     50 |      111 |   13.4 |   16.9 |   3.5 [  2.3,  4.8]    |   1.8 [ 1.2, 2.4] |  0.87
+   roaming  |    15 |    100 |      222 |   11.2 |   15.5 |   4.2 [  2.9,  5.7]    |   4.2 [ 2.9, 5.7] |  0.91
+   roaming  |    15 |    200 |      444 |    8.7 |   13.1 |   4.4 [  3.0,  5.7]    |   8.8 [ 6.2,11.6] |  0.88
+   roaming  |    15 |    400 |      888 |    8.6 |   13.0 |   4.5 [  3.2,  5.8]    |  17.8 [13.0,22.9] |  0.88
+   roaming  |    20 |     50 |      111 |   13.9 |   16.3 |   2.4 [  1.6,  3.4]    |   1.2 [ 0.8, 1.7] |  0.78
+   roaming  |    20 |    100 |      222 |   15.2 |   17.8 |   2.7 [  2.0,  3.5]    |   2.7 [ 2.0, 3.6] |  0.83
+   roaming  |    20 |    200 |      444 |   18.3 |   21.0 |   2.6 [  1.9,  3.5]    |   5.3 [ 3.9, 7.1] |  0.83
+   roaming  |    20 |    400 |      888 |   22.3 |   25.0 |   2.7 [  2.1,  3.5]    |  10.8 [ 8.1,13.9] |  0.83
+   tracking |     5 |     50 |      111 |    1.2 |  100.0 |  98.8 [ 98.0, 99.4]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |     5 |    100 |      222 |    1.6 |  100.0 |  98.4 [ 98.0, 98.7]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |     5 |    200 |      444 |    1.3 |  100.0 |  98.7 [ 98.5, 98.9]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |     5 |    400 |      888 |    1.0 |  100.0 |  99.0 [ 99.0, 99.1]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |    10 |     50 |      111 |    0.0 |  100.0 | 100.0 [100.0,100.0]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |    10 |    100 |      222 |    0.0 |  100.0 | 100.0 [100.0,100.0]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |    10 |    200 |      444 |    0.4 |  100.0 |  99.6 [ 99.5, 99.7]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |    10 |    400 |      888 |    1.2 |  100.0 |  98.8 [ 98.8, 98.8]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |    15 |     50 |      111 |    6.2 |  100.0 |  93.8 [ 93.5, 94.2]    |   0.9 [ 0.9, 0.9] | 121.00
+   tracking |    15 |    100 |      222 |    5.0 |  100.0 |  95.0 [ 94.7, 95.4]    |   1.0 [ 0.9, 1.0] | 121.00
+   tracking |    15 |    200 |      444 |    6.5 |  100.0 |  93.5 [ 93.4, 93.6]    |   0.9 [ 0.9, 0.9] | 121.00
+   tracking |    15 |    400 |      888 |    9.2 |  100.0 |  90.8 [ 90.7, 90.8]    |   0.9 [ 0.9, 0.9] | 121.00
+   tracking |    20 |     50 |      111 |   21.8 |  100.0 |  78.2 [ 76.5, 80.1]    |   0.8 [ 0.8, 0.8] | 121.00
+   tracking |    20 |    100 |      222 |   26.4 |  100.0 |  73.6 [ 73.2, 73.9]    |   0.7 [ 0.7, 0.7] | 121.00
+   tracking |    20 |    200 |      444 |   27.3 |  100.0 |  72.7 [ 72.5, 73.0]    |   0.7 [ 0.7, 0.7] | 121.00
+   tracking |    20 |    400 |      888 |   23.7 |  100.0 |  76.3 [ 76.2, 76.4]    |   0.8 [ 0.8, 0.8] | 121.00
+
+ Read: separate INDIVIDUAL RISK from POPULATION LOAD. With load held FIXED per run (cellLoad),
+ per-UE outage is ~flat across UE count -- so UE DENSITY does not change one phone's risk; only SPEED does
+ (this flatness is the decoupling check). The TOTAL count rises with UE count (population exposure) even
+ where per-UE risk is flat. Tracking concentrates risk on ~1 victim (high per-UE, count~1); static/roaming
+ spread it over the area. Speed changes both exposure time and per-UE trigger risk. For the congestion
+ effect, compare runs at different cellLoad. This is the OUTAGE/EXPOSURE screen; per-mechanism density x
+ speed (HO delay, access-fail, ping-pong, RLF) comes from exp106/72/48/105/107 run across the sweep. Saved EXP124.
+[exp124_defaultLoad] OK (15241.5s) -> 1/1 csv
+
+[exp124_cellLoad_0.50] seed=20261215 ...
+EXP-124 crossed density x speed x mode | cluster 19 cells, area 0.450 km^2 => 42.2 cells/km^2
+   UE-density levels: 50 UE (111/km^2, 2.6/cell) 100 UE (222/km^2, 5.3/cell) 200 UE (444/km^2, 10.5/cell) 400 UE (888/km^2, 21.1/cell)
+   load mode: FIXED cellLoad=0.50 (count sweep = exposure; sweep cellLoad across runs for congestion)
+  static   speed  5 m/s done
+  static   speed 10 m/s done
+  static   speed 15 m/s done
+  static   speed 20 m/s done
+  roaming  speed  5 m/s done
+  roaming  speed 10 m/s done
+  roaming  speed 15 m/s done
+  roaming  speed 20 m/s done
+  tracking speed  5 m/s done
+  tracking speed 10 m/s done
+  tracking speed 15 m/s done
+  tracking speed 20 m/s done
+
+ CROSSED OUTCOMES -- outage proxy. per-UE: clean (congestion only) / attacked / ATTACK MARGIN = attacked-clean [95% CI]
+   mode     | spd   | Nue    | dens/km2 | clean%  | atk%     | ATTACK MARGIN % [CI] | atk-margin count | expo s
+   static   |     5 |     50 |      111 |    0.0 |    8.5 |   8.5 [  8.2,  8.8]    |   4.2 [ 4.1, 4.4] | 10.00
+   static   |     5 |    100 |      222 |    1.0 |    9.3 |   8.3 [  8.2,  8.5]    |   8.3 [ 8.2, 8.5] | 10.03
+   static   |     5 |    200 |      444 |    0.5 |    8.8 |   8.3 [  8.2,  8.4]    |  16.7 [16.5,16.8] |  9.85
+   static   |     5 |    400 |      888 |    1.1 |    9.3 |   8.3 [  8.2,  8.4]    |  33.2 [32.9,33.5] |  9.81
+   static   |    10 |     50 |      111 |    7.0 |   15.3 |   8.3 [  8.1,  8.7]    |   4.2 [ 4.0, 4.3] |  9.38
+   static   |    10 |    100 |      222 |    6.8 |   15.2 |   8.3 [  8.2,  8.5]    |   8.3 [ 8.2, 8.5] |  8.41
+   static   |    10 |    200 |      444 |    6.0 |   14.4 |   8.3 [  8.2,  8.4]    |  16.7 [16.5,16.8] |  8.90
+   static   |    10 |    400 |      888 |    4.7 |   12.8 |   8.1 [  8.0,  8.1]    |  32.3 [32.2,32.5] |  8.50
+   static   |    15 |     50 |      111 |   23.4 |   29.9 |   6.5 [  6.2,  6.8]    |   3.2 [ 3.1, 3.4] |  5.85
+   static   |    15 |    100 |      222 |   22.7 |   29.8 |   7.1 [  6.9,  7.3]    |   7.1 [ 6.9, 7.3] |  6.45
+   static   |    15 |    200 |      444 |   22.2 |   29.5 |   7.3 [  7.2,  7.4]    |  14.7 [14.5,14.8] |  7.30
+   static   |    15 |    400 |      888 |   19.7 |   26.8 |   7.1 [  7.1,  7.2]    |  28.4 [28.2,28.7] |  7.27
+   static   |    20 |     50 |      111 |   42.7 |   48.8 |   6.2 [  6.0,  6.4]    |   3.1 [ 3.0, 3.2] |  5.57
+   static   |    20 |    100 |      222 |   40.5 |   46.7 |   6.2 [  6.0,  6.3]    |   6.2 [ 6.0, 6.3] |  5.16
+   static   |    20 |    200 |      444 |   41.1 |   46.5 |   5.4 [  5.3,  5.5]    |  10.8 [10.7,11.0] |  5.57
+   static   |    20 |    400 |      888 |   39.2 |   45.6 |   6.3 [  6.3,  6.4]    |  25.2 [25.1,25.4] |  6.54
+   roaming  |     5 |     50 |      111 |    0.0 |    5.8 |   5.8 [  4.1,  7.7]    |   2.9 [ 2.0, 3.8] |  0.76
+   roaming  |     5 |    100 |      222 |    1.5 |    6.6 |   5.1 [  3.5,  6.8]    |   5.1 [ 3.5, 6.8] |  0.69
+   roaming  |     5 |    200 |      444 |    1.8 |    6.8 |   5.0 [  3.4,  6.6]    |  10.0 [ 6.9,13.2] |  0.69
+   roaming  |     5 |    400 |      888 |    1.0 |    5.9 |   4.9 [  3.5,  6.5]    |  19.8 [13.9,26.2] |  0.67
+   roaming  |    10 |     50 |      111 |    3.3 |    9.1 |   5.8 [  4.2,  7.3]    |   2.9 [ 2.1, 3.6] |  0.60
+   roaming  |    10 |    100 |      222 |    3.0 |    8.2 |   5.2 [  3.9,  6.5]    |   5.2 [ 3.9, 6.5] |  0.58
+   roaming  |    10 |    200 |      444 |    2.2 |    7.4 |   5.2 [  3.9,  6.5]    |  10.3 [ 7.8,13.1] |  0.57
+   roaming  |    10 |    400 |      888 |    2.3 |    7.4 |   5.2 [  3.9,  6.4]    |  20.7 [15.6,26.1] |  0.58
+   roaming  |    15 |     50 |      111 |   24.2 |   27.5 |   3.3 [  2.2,  4.7]    |   1.7 [ 1.1, 2.3] |  0.42
+   roaming  |    15 |    100 |      222 |   22.6 |   26.3 |   3.7 [  2.4,  5.0]    |   3.7 [ 2.4, 5.0] |  0.44
+   roaming  |    15 |    200 |      444 |   19.9 |   23.6 |   3.7 [  2.5,  4.9]    |   7.5 [ 5.1,10.0] |  0.42
+   roaming  |    15 |    400 |      888 |   19.4 |   23.2 |   3.8 [  2.7,  5.0]    |  15.3 [11.0,19.7] |  0.43
+   roaming  |    20 |     50 |      111 |   24.1 |   26.2 |   2.1 [  1.2,  3.1]    |   1.0 [ 0.6, 1.5] |  0.33
+   roaming  |    20 |    100 |      222 |   29.3 |   31.5 |   2.1 [  1.5,  2.9]    |   2.1 [ 1.4, 3.0] |  0.36
+   roaming  |    20 |    200 |      444 |   32.1 |   34.1 |   2.1 [  1.5,  2.8]    |   4.1 [ 3.0, 5.5] |  0.35
+   roaming  |    20 |    400 |      888 |   37.2 |   39.4 |   2.2 [  1.7,  2.8]    |   8.7 [ 6.6,11.1] |  0.37
+   tracking |     5 |     50 |      111 |    1.2 |  100.0 |  98.8 [ 98.0, 99.4]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |     5 |    100 |      222 |    1.6 |  100.0 |  98.4 [ 98.0, 98.7]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |     5 |    200 |      444 |    1.3 |  100.0 |  98.7 [ 98.5, 98.9]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |     5 |    400 |      888 |    1.0 |  100.0 |  99.0 [ 99.0, 99.1]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |    10 |     50 |      111 |    2.2 |  100.0 |  97.8 [ 96.8, 98.7]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |    10 |    100 |      222 |    5.0 |  100.0 |  95.0 [ 94.5, 95.4]    |   0.9 [ 0.9, 1.0] | 121.00
+   tracking |    10 |    200 |      444 |    4.2 |  100.0 |  95.8 [ 95.7, 95.9]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |    10 |    400 |      888 |    4.8 |  100.0 |  95.2 [ 95.1, 95.3]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |    15 |     50 |      111 |   19.0 |  100.0 |  81.0 [ 80.6, 81.5]    |   0.8 [ 0.8, 0.8] | 121.00
+   tracking |    15 |    100 |      222 |   18.6 |  100.0 |  81.4 [ 81.0, 81.8]    |   0.8 [ 0.8, 0.8] | 121.00
+   tracking |    15 |    200 |      444 |   18.3 |  100.0 |  81.7 [ 81.6, 81.8]    |   0.8 [ 0.8, 0.8] | 120.99
+   tracking |    15 |    400 |      888 |   20.7 |  100.0 |  79.3 [ 79.2, 79.3]    |   0.8 [ 0.8, 0.8] | 120.99
+   tracking |    20 |     50 |      111 |   29.7 |  100.0 |  70.3 [ 68.6, 72.2]    |   0.7 [ 0.7, 0.7] | 121.00
+   tracking |    20 |    100 |      222 |   36.5 |  100.0 |  63.5 [ 63.0, 64.0]    |   0.6 [ 0.6, 0.6] | 120.87
+   tracking |    20 |    200 |      444 |   40.0 |  100.0 |  60.0 [ 59.6, 60.5]    |   0.6 [ 0.6, 0.6] | 120.91
+   tracking |    20 |    400 |      888 |   37.8 |  100.0 |  62.2 [ 62.1, 62.4]    |   0.6 [ 0.6, 0.6] | 120.94
+
+ Read: separate INDIVIDUAL RISK from POPULATION LOAD. With load held FIXED per run (cellLoad),
+ per-UE outage is ~flat across UE count -- so UE DENSITY does not change one phone's risk; only SPEED does
+ (this flatness is the decoupling check). The TOTAL count rises with UE count (population exposure) even
+ where per-UE risk is flat. Tracking concentrates risk on ~1 victim (high per-UE, count~1); static/roaming
+ spread it over the area. Speed changes both exposure time and per-UE trigger risk. For the congestion
+ effect, compare runs at different cellLoad. This is the OUTAGE/EXPOSURE screen; per-mechanism density x
+ speed (HO delay, access-fail, ping-pong, RLF) comes from exp106/72/48/105/107 run across the sweep. Saved EXP124.
+[exp124_cellLoad_0.50] OK (18789.2s) -> 1/1 csv
+
+[exp124_cellLoad_0.70] seed=20261215 ...
+EXP-124 crossed density x speed x mode | cluster 19 cells, area 0.450 km^2 => 42.2 cells/km^2
+   UE-density levels: 50 UE (111/km^2, 2.6/cell) 100 UE (222/km^2, 5.3/cell) 200 UE (444/km^2, 10.5/cell) 400 UE (888/km^2, 21.1/cell)
+   load mode: FIXED cellLoad=0.70 (count sweep = exposure; sweep cellLoad across runs for congestion)
+  static   speed  5 m/s done
+  static   speed 10 m/s done
+  static   speed 15 m/s done
+  static   speed 20 m/s done
+  roaming  speed  5 m/s done
+  roaming  speed 10 m/s done
+  roaming  speed 15 m/s done
+  roaming  speed 20 m/s done
+  tracking speed  5 m/s done
+  tracking speed 10 m/s done
+  tracking speed 15 m/s done
+  tracking speed 20 m/s done
+
+ CROSSED OUTCOMES -- outage proxy. per-UE: clean (congestion only) / attacked / ATTACK MARGIN = attacked-clean [95% CI]
+   mode     | spd   | Nue    | dens/km2 | clean%  | atk%     | ATTACK MARGIN % [CI] | atk-margin count | expo s
+   static   |     5 |     50 |      111 |    0.0 |    8.5 |   8.5 [  8.2,  8.8]    |   4.2 [ 4.1, 4.4] |  9.95
+   static   |     5 |    100 |      222 |    3.0 |   11.3 |   8.3 [  8.2,  8.5]    |   8.3 [ 8.2, 8.5] |  9.95
+   static   |     5 |    200 |      444 |    1.5 |    9.8 |   8.3 [  8.2,  8.4]    |  16.7 [16.5,16.8] |  9.76
+   static   |     5 |    400 |      888 |    1.6 |    9.8 |   8.3 [  8.2,  8.4]    |  33.2 [32.9,33.5] |  9.69
+   static   |    10 |     50 |      111 |    9.2 |   17.6 |   8.3 [  8.1,  8.7]    |   4.2 [ 4.0, 4.3] |  9.05
+   static   |    10 |    100 |      222 |    8.5 |   16.8 |   8.3 [  8.2,  8.5]    |   8.3 [ 8.2, 8.5] |  8.06
+   static   |    10 |    200 |      444 |    8.4 |   16.8 |   8.3 [  8.2,  8.4]    |  16.7 [16.5,16.8] |  8.65
+   static   |    10 |    400 |      888 |    6.6 |   14.7 |   8.1 [  8.0,  8.1]    |  32.3 [32.2,32.5] |  8.25
+   static   |    15 |     50 |      111 |   26.8 |   31.9 |   5.2 [  4.7,  5.8]    |   2.6 [ 2.3, 2.9] |  5.58
+   static   |    15 |    100 |      222 |   27.2 |   33.4 |   6.2 [  6.0,  6.4]    |   6.2 [ 5.9, 6.4] |  6.10
+   static   |    15 |    200 |      444 |   25.7 |   32.6 |   6.9 [  6.8,  7.0]    |  13.8 [13.5,14.0] |  7.02
+   static   |    15 |    400 |      888 |   23.4 |   30.1 |   6.6 [  6.6,  6.7]    |  26.5 [26.2,26.9] |  6.97
+   static   |    20 |     50 |      111 |   48.3 |   54.5 |   6.2 [  6.0,  6.4]    |   3.1 [ 3.0, 3.2] |  5.22
+   static   |    20 |    100 |      222 |   47.5 |   52.7 |   5.2 [  5.0,  5.3]    |   5.2 [ 5.0, 5.3] |  4.86
+   static   |    20 |    200 |      444 |   48.5 |   53.3 |   4.8 [  4.7,  4.9]    |   9.6 [ 9.4, 9.8] |  5.20
+   static   |    20 |    400 |      888 |   45.5 |   51.3 |   5.8 [  5.8,  5.9]    |  23.2 [23.1,23.4] |  6.21
+   roaming  |     5 |     50 |      111 |    0.0 |    5.8 |   5.8 [  4.2,  7.7]    |   2.9 [ 2.1, 3.9] |  0.67
+   roaming  |     5 |    100 |      222 |    1.5 |    6.6 |   5.2 [  3.6,  6.8]    |   5.2 [ 3.6, 6.8] |  0.61
+   roaming  |     5 |    200 |      444 |    1.8 |    6.8 |   5.0 [  3.5,  6.6]    |  10.0 [ 6.9,13.2] |  0.59
+   roaming  |     5 |    400 |      888 |    1.2 |    6.2 |   4.9 [  3.5,  6.5]    |  19.7 [13.8,26.2] |  0.58
+   roaming  |    10 |     50 |      111 |    3.3 |    9.1 |   5.8 [  4.2,  7.3]    |   2.9 [ 2.1, 3.6] |  0.51
+   roaming  |    10 |    100 |      222 |    3.0 |    8.2 |   5.2 [  3.9,  6.5]    |   5.2 [ 3.9, 6.5] |  0.50
+   roaming  |    10 |    200 |      444 |    3.7 |    8.8 |   5.1 [  3.8,  6.4]    |  10.2 [ 7.7,12.9] |  0.50
+   roaming  |    10 |    400 |      888 |    4.3 |    9.4 |   5.1 [  3.8,  6.3]    |  20.3 [15.2,25.7] |  0.51
+   roaming  |    15 |     50 |      111 |   31.4 |   34.6 |   3.2 [  2.0,  4.4]    |   1.6 [ 1.0, 2.2] |  0.37
+   roaming  |    15 |    100 |      222 |   26.8 |   30.4 |   3.6 [  2.3,  5.0]    |   3.6 [ 2.4, 5.1] |  0.38
+   roaming  |    15 |    200 |      444 |   24.1 |   27.7 |   3.6 [  2.4,  4.8]    |   7.1 [ 4.8, 9.6] |  0.36
+   roaming  |    15 |    400 |      888 |   23.7 |   27.3 |   3.6 [  2.5,  4.7]    |  14.5 [10.2,18.8] |  0.37
+   roaming  |    20 |     50 |      111 |   33.2 |   35.2 |   2.0 [  1.2,  3.0]    |   1.0 [ 0.6, 1.5] |  0.27
+   roaming  |    20 |    100 |      222 |   37.1 |   39.1 |   2.0 [  1.4,  2.8]    |   2.0 [ 1.3, 2.9] |  0.29
+   roaming  |    20 |    200 |      444 |   38.2 |   40.1 |   1.9 [  1.4,  2.5]    |   3.8 [ 2.8, 5.0] |  0.29
+   roaming  |    20 |    400 |      888 |   43.2 |   45.2 |   2.0 [  1.5,  2.6]    |   7.8 [ 6.0,10.1] |  0.30
+   tracking |     5 |     50 |      111 |    1.2 |  100.0 |  98.8 [ 98.0, 99.4]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |     5 |    100 |      222 |    1.6 |  100.0 |  98.4 [ 98.0, 98.7]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |     5 |    200 |      444 |    1.8 |  100.0 |  98.2 [ 98.0, 98.4]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |     5 |    400 |      888 |    1.2 |  100.0 |  98.8 [ 98.7, 98.9]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |    10 |     50 |      111 |    3.0 |  100.0 |  97.0 [ 96.3, 97.6]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |    10 |    100 |      222 |    6.0 |  100.0 |  94.0 [ 93.5, 94.4]    |   0.9 [ 0.9, 0.9] | 121.00
+   tracking |    10 |    200 |      444 |    5.2 |  100.0 |  94.8 [ 94.7, 94.9]    |   0.9 [ 0.9, 0.9] | 121.00
+   tracking |    10 |    400 |      888 |    6.0 |  100.0 |  94.0 [ 93.9, 94.1]    |   0.9 [ 0.9, 0.9] | 121.00
+   tracking |    15 |     50 |      111 |   27.8 |  100.0 |  72.2 [ 71.6, 72.7]    |   0.7 [ 0.7, 0.7] | 121.00
+   tracking |    15 |    100 |      222 |   25.2 |  100.0 |  74.8 [ 74.2, 75.3]    |   0.7 [ 0.7, 0.8] | 121.00
+   tracking |    15 |    200 |      444 |   25.9 |  100.0 |  74.1 [ 73.9, 74.3]    |   0.7 [ 0.7, 0.7] | 120.98
+   tracking |    15 |    400 |      888 |   25.5 |  100.0 |  74.5 [ 74.4, 74.6]    |   0.7 [ 0.7, 0.7] | 120.98
+   tracking |    20 |     50 |      111 |   33.9 |  100.0 |  66.1 [ 65.1, 67.2]    |   0.7 [ 0.7, 0.7] | 120.98
+   tracking |    20 |    100 |      222 |   41.5 |  100.0 |  58.5 [ 58.1, 58.9]    |   0.6 [ 0.6, 0.6] | 120.79
+   tracking |    20 |    200 |      444 |   44.5 |  100.0 |  55.5 [ 55.3, 55.8]    |   0.6 [ 0.6, 0.6] | 120.82
+   tracking |    20 |    400 |      888 |   43.5 |  100.0 |  56.5 [ 56.4, 56.6]    |   0.6 [ 0.6, 0.6] | 120.87
+
+ Read: separate INDIVIDUAL RISK from POPULATION LOAD. With load held FIXED per run (cellLoad),
+ per-UE outage is ~flat across UE count -- so UE DENSITY does not change one phone's risk; only SPEED does
+ (this flatness is the decoupling check). The TOTAL count rises with UE count (population exposure) even
+ where per-UE risk is flat. Tracking concentrates risk on ~1 victim (high per-UE, count~1); static/roaming
+ spread it over the area. Speed changes both exposure time and per-UE trigger risk. For the congestion
+ effect, compare runs at different cellLoad. This is the OUTAGE/EXPOSURE screen; per-mechanism density x
+ speed (HO delay, access-fail, ping-pong, RLF) comes from exp106/72/48/105/107 run across the sweep. Saved EXP124.
+[exp124_cellLoad_0.70] OK (18923.1s) -> 1/1 csv
+
+[exp124_cellLoad_0.90] seed=20261215 ...
+EXP-124 crossed density x speed x mode | cluster 19 cells, area 0.450 km^2 => 42.2 cells/km^2
+   UE-density levels: 50 UE (111/km^2, 2.6/cell) 100 UE (222/km^2, 5.3/cell) 200 UE (444/km^2, 10.5/cell) 400 UE (888/km^2, 21.1/cell)
+   load mode: FIXED cellLoad=0.90 (count sweep = exposure; sweep cellLoad across runs for congestion)
+  static   speed  5 m/s done
+  static   speed 10 m/s done
+  static   speed 15 m/s done
+  static   speed 20 m/s done
+  roaming  speed  5 m/s done
+  roaming  speed 10 m/s done
+  roaming  speed 15 m/s done
+  roaming  speed 20 m/s done
+  tracking speed  5 m/s done
+  tracking speed 10 m/s done
+  tracking speed 15 m/s done
+  tracking speed 20 m/s done
+
+ CROSSED OUTCOMES -- outage proxy. per-UE: clean (congestion only) / attacked / ATTACK MARGIN = attacked-clean [95% CI]
+   mode     | spd   | Nue    | dens/km2 | clean%  | atk%     | ATTACK MARGIN % [CI] | atk-margin count | expo s
+   static   |     5 |     50 |      111 |    1.6 |   10.1 |   8.5 [  8.2,  8.8]    |   4.2 [ 4.1, 4.4] |  9.89
+   static   |     5 |    100 |      222 |    3.8 |   12.1 |   8.3 [  8.2,  8.5]    |   8.3 [ 8.2, 8.5] |  9.85
+   static   |     5 |    200 |      444 |    1.9 |   10.2 |   8.3 [  8.2,  8.4]    |  16.7 [16.5,16.8] |  9.66
+   static   |     5 |    400 |      888 |    1.8 |   10.0 |   8.3 [  8.2,  8.4]    |  33.2 [32.9,33.5] |  9.59
+   static   |    10 |     50 |      111 |   11.9 |   20.2 |   8.3 [  8.1,  8.7]    |   4.2 [ 4.0, 4.3] |  8.88
+   static   |    10 |    100 |      222 |    9.8 |   18.2 |   8.3 [  8.2,  8.5]    |   8.3 [ 8.2, 8.5] |  7.88
+   static   |    10 |    200 |      444 |    9.1 |   17.4 |   8.3 [  8.2,  8.4]    |  16.7 [16.5,16.8] |  8.50
+   static   |    10 |    400 |      888 |    9.4 |   17.5 |   8.1 [  8.0,  8.1]    |  32.3 [32.2,32.5] |  8.08
+   static   |    15 |     50 |      111 |   32.7 |   37.8 |   5.2 [  4.7,  5.8]    |   2.6 [ 2.3, 2.9] |  5.49
+   static   |    15 |    100 |      222 |   31.6 |   37.8 |   6.2 [  6.0,  6.4]    |   6.2 [ 5.9, 6.4] |  5.84
+   static   |    15 |    200 |      444 |   29.7 |   36.6 |   6.9 [  6.8,  7.0]    |  13.8 [13.5,14.1] |  6.78
+   static   |    15 |    400 |      888 |   27.3 |   33.9 |   6.6 [  6.6,  6.7]    |  26.6 [26.2,27.0] |  6.72
+   static   |    20 |     50 |      111 |   51.7 |   56.9 |   5.2 [  4.7,  5.5]    |   2.6 [ 2.4, 2.8] |  5.08
+   static   |    20 |    100 |      222 |   50.7 |   54.9 |   4.2 [  4.0,  4.3]    |   4.2 [ 4.0, 4.3] |  4.65
+   static   |    20 |    200 |      444 |   51.1 |   55.4 |   4.3 [  4.2,  4.4]    |   8.6 [ 8.4, 8.8] |  4.95
+   static   |    20 |    400 |      888 |   49.3 |   54.8 |   5.6 [  5.5,  5.6]    |  22.2 [22.1,22.4] |  5.94
+   roaming  |     5 |     50 |      111 |    0.0 |    5.8 |   5.8 [  4.2,  7.7]    |   2.9 [ 2.1, 3.9] |  0.59
+   roaming  |     5 |    100 |      222 |    2.5 |    7.6 |   5.1 [  3.6,  6.8]    |   5.1 [ 3.5, 6.8] |  0.54
+   roaming  |     5 |    200 |      444 |    2.3 |    7.2 |   5.0 [  3.4,  6.6]    |  10.0 [ 6.9,13.2] |  0.53
+   roaming  |     5 |    400 |      888 |    1.8 |    6.7 |   4.9 [  3.5,  6.5]    |  19.7 [13.9,26.1] |  0.52
+   roaming  |    10 |     50 |      111 |    4.4 |   10.2 |   5.8 [  4.2,  7.3]    |   2.9 [ 2.1, 3.6] |  0.47
+   roaming  |    10 |    100 |      222 |    3.5 |    8.7 |   5.2 [  3.9,  6.5]    |   5.2 [ 3.9, 6.5] |  0.46
+   roaming  |    10 |    200 |      444 |    5.5 |   10.5 |   5.0 [  3.8,  6.4]    |  10.1 [ 7.6,12.8] |  0.45
+   roaming  |    10 |    400 |      888 |    5.7 |   10.7 |   5.1 [  3.8,  6.2]    |  20.2 [15.2,25.5] |  0.46
+   roaming  |    15 |     50 |      111 |   31.4 |   34.6 |   3.2 [  2.0,  4.4]    |   1.6 [ 1.0, 2.2] |  0.33
+   roaming  |    15 |    100 |      222 |   29.4 |   33.0 |   3.6 [  2.3,  4.9]    |   3.6 [ 2.3, 4.9] |  0.34
+   roaming  |    15 |    200 |      444 |   26.1 |   29.6 |   3.5 [  2.3,  4.7]    |   7.0 [ 4.7, 9.4] |  0.33
+   roaming  |    15 |    400 |      888 |   26.0 |   29.5 |   3.5 [  2.4,  4.6]    |  14.0 [ 9.8,18.1] |  0.34
+   roaming  |    20 |     50 |      111 |   38.0 |   40.0 |   2.0 [  1.2,  3.0]    |   1.0 [ 0.6, 1.5] |  0.23
+   roaming  |    20 |    100 |      222 |   39.8 |   41.8 |   2.0 [  1.4,  2.8]    |   2.0 [ 1.3, 2.9] |  0.25
+   roaming  |    20 |    200 |      444 |   43.2 |   45.0 |   1.8 [  1.3,  2.4]    |   3.5 [ 2.5, 4.9] |  0.24
+   roaming  |    20 |    400 |      888 |   46.8 |   48.6 |   1.8 [  1.4,  2.4]    |   7.3 [ 5.5, 9.4] |  0.26
+   tracking |     5 |     50 |      111 |    1.2 |  100.0 |  98.8 [ 98.0, 99.4]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |     5 |    100 |      222 |    1.6 |  100.0 |  98.4 [ 98.0, 98.7]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |     5 |    200 |      444 |    1.8 |  100.0 |  98.2 [ 98.0, 98.4]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |     5 |    400 |      888 |    1.5 |  100.0 |  98.5 [ 98.5, 98.6]    |   1.0 [ 1.0, 1.0] | 121.00
+   tracking |    10 |     50 |      111 |    7.0 |  100.0 |  93.0 [ 92.3, 93.6]    |   0.9 [ 0.9, 0.9] | 121.00
+   tracking |    10 |    100 |      222 |    8.0 |  100.0 |  92.0 [ 91.5, 92.4]    |   0.9 [ 0.9, 0.9] | 121.00
+   tracking |    10 |    200 |      444 |    7.2 |  100.0 |  92.8 [ 92.7, 92.9]    |   0.9 [ 0.9, 0.9] | 121.00
+   tracking |    10 |    400 |      888 |    8.4 |  100.0 |  91.6 [ 91.5, 91.6]    |   0.9 [ 0.9, 0.9] | 121.00
+   tracking |    15 |     50 |      111 |   28.0 |  100.0 |  72.0 [ 71.2, 72.7]    |   0.7 [ 0.7, 0.7] | 121.00
+   tracking |    15 |    100 |      222 |   25.3 |  100.0 |  74.7 [ 74.0, 75.2]    |   0.7 [ 0.7, 0.8] | 121.00
+   tracking |    15 |    200 |      444 |   28.0 |  100.0 |  72.0 [ 71.8, 72.3]    |   0.7 [ 0.7, 0.7] | 120.97
+   tracking |    15 |    400 |      888 |   27.3 |  100.0 |  72.7 [ 72.6, 72.8]    |   0.7 [ 0.7, 0.7] | 120.96
+   tracking |    20 |     50 |      111 |   41.8 |  100.0 |  58.2 [ 57.1, 59.4]    |   0.6 [ 0.6, 0.6] | 120.96
+   tracking |    20 |    100 |      222 |   47.2 |  100.0 |  52.8 [ 52.4, 53.2]    |   0.5 [ 0.5, 0.5] | 120.64
+   tracking |    20 |    200 |      444 |   49.0 |  100.0 |  51.0 [ 50.8, 51.3]    |   0.5 [ 0.5, 0.5] | 120.67
+   tracking |    20 |    400 |      888 |   46.7 |  100.0 |  53.3 [ 53.2, 53.4]    |   0.5 [ 0.5, 0.5] | 120.76
+
+ Read: separate INDIVIDUAL RISK from POPULATION LOAD. With load held FIXED per run (cellLoad),
+ per-UE outage is ~flat across UE count -- so UE DENSITY does not change one phone's risk; only SPEED does
+ (this flatness is the decoupling check). The TOTAL count rises with UE count (population exposure) even
+ where per-UE risk is flat. Tracking concentrates risk on ~1 victim (high per-UE, count~1); static/roaming
+ spread it over the area. Speed changes both exposure time and per-UE trigger risk. For the congestion
+ effect, compare runs at different cellLoad. This is the OUTAGE/EXPOSURE screen; per-mechanism density x
+ speed (HO delay, access-fail, ping-pong, RLF) comes from exp106/72/48/105/107 run across the sweep. Saved EXP124.
+[exp124_cellLoad_0.90] OK (16469.9s) -> 1/1 csv
+
+----- CONTROL -----
+
+[exp118] seed=20261216 ...
+== EXP-118 multi-architecture predictive-handover demotion (GRU/LSTM/BiLSTM/TCN/Transformer) ==
+ [gru] loading C:\Users\IITG\Desktop\teda base paer works\matlab 5g\canonical_project_pre_smoke\canonical_project_v4\core_umi complete_implemenation\core\artifacts\event_predictor_gru_K10.mat
+ [lstm] loading C:\Users\IITG\Desktop\teda base paer works\matlab 5g\canonical_project_pre_smoke\canonical_project_v4\core_umi complete_implemenation\core\artifacts\event_predictor_lstm_K10.mat
+ [bilstm] loading C:\Users\IITG\Desktop\teda base paer works\matlab 5g\canonical_project_pre_smoke\canonical_project_v4\core_umi complete_implemenation\core\artifacts\event_predictor_bilstm_K10.mat
+ [tcn] loading C:\Users\IITG\Desktop\teda base paer works\matlab 5g\canonical_project_pre_smoke\canonical_project_v4\core_umi complete_implemenation\core\artifacts\event_predictor_tcn_K10.mat
+ [transformer] loading C:\Users\IITG\Desktop\teda base paer works\matlab 5g\canonical_project_pre_smoke\canonical_project_v4\core_umi complete_implemenation\core\artifacts\event_predictor_transformer_K10.mat
+
+ Held-out predictor quality (same data, same budget, only the layer graph differs):
+   arch         | precision | Brier  |  F1   |  AUC
+   gru          |   0.981   | 0.0137 | 0.978 | 0.999
+   lstm         |   0.981   | 0.0130 | 0.980 | 0.999
+   bilstm       |   0.978   | 0.0133 | 0.979 | 0.999
+   tcn          |   0.977   | 0.0142 | 0.978 | 0.999
+   transformer  |   0.962   | 0.0203 | 0.968 | 0.997
+
+ One mobility pass: 24 dep x 25 UE, jam window 100 ms, onsets -0.1..0.4 s
+  dep  1 done
+  dep  2 done
+  dep  3 done
+  dep  4 done
+  dep  5 done
+  dep  6 done
+  dep  7 done
+  dep  8 done
+  dep  9 done
+  dep 10 done
+  dep 11 done
+  dep 12 done
+  dep 13 done
+  dep 14 done
+  dep 15 done
+  dep 16 done
+  dep 17 done
+  dep 18 done
+  dep 19 done
+  dep 20 done
+  dep 21 done
+  dep 22 done
+  dep 23 done
+  dep 24 done
+
+ Prediction benefit over reactive, by onset regime (attacker picks the onset):
+   arch         | precision | GUARANTEED (worst-onset) gain | onset-avg gain | best-case peak*
+   gru          |   0.981   |             +0.0             |      +0.0      |     +98.1
+   lstm         |   0.981   |             +0.0             |      +0.0      |     +98.1
+   bilstm       |   0.978   |             +0.0             |      +0.0      |     +97.8
+   tcn          |   0.977   |             +0.0             |      +0.0      |     +97.7
+   transformer  |   0.962   |             +0.0             |      +0.0      |     +96.2
+   (perfect)    |   1.000   |             +0.0             |      +0.0      |     +100.0  <= PERFECT cap
+   (* best-case peak is the single onset the adversary would avoid; not the operative metric.)
+
+ Architecture spread: precision 0.962..0.981 (2.0 pp) ; guaranteed-gain 0.0..0.0 pp (spread 0.0 pp)
+
+ VERDICT:
+  - Against an onset-choosing attacker, the GUARANTEED gain of even a PERFECT predictor is +0.0 pp:
+    prediction cannot be relied on to beat reactive. Its prep-latency lead helps only at favourable
+    onsets the adversary avoids (best-case peak +100 pp). Consistent with exp113 (reactive ~ predictive).
+  - All five architectures (GRU/LSTM/BiLSTM/TCN/Transformer) lie within 0.0 pp (precision 0.962..0.981):
+    the demotion is ARCHITECTURE-INVARIANT -- a stronger forecaster is not the lever. Axis 4 closed.
+[exp118] OK (74.5s) -> 1/1 csv
+
+[exp122] seed=20261217 ...
+EXP-122 predictive-CHO attack cost | 24 dep x 12 UE | P_v -30.0 dBm | gate 0.50 | D in [0.08..1.00] s
+  dep  1 done (12 valid UEs so far)
+  dep  2 done (24 valid UEs so far)
+  dep  3 done (36 valid UEs so far)
+  dep  4 done (48 valid UEs so far)
+  dep  5 done (60 valid UEs so far)
+  dep  6 done (72 valid UEs so far)
+  dep  7 done (84 valid UEs so far)
+  dep  8 done (96 valid UEs so far)
+  dep  9 done (108 valid UEs so far)
+  dep 10 done (120 valid UEs so far)
+  dep 11 done (132 valid UEs so far)
+  dep 12 done (144 valid UEs so far)
+  dep 13 done (156 valid UEs so far)
+  dep 14 done (168 valid UEs so far)
+  dep 15 done (180 valid UEs so far)
+  dep 16 done (192 valid UEs so far)
+  dep 17 done (204 valid UEs so far)
+  dep 18 done (216 valid UEs so far)
+  dep 19 done (228 valid UEs so far)
+  dep 20 done (240 valid UEs so far)
+  dep 21 done (252 valid UEs so far)
+  dep 22 done (264 valid UEs so far)
+  dep 23 done (276 valid UEs so far)
+  dep 24 done (288 valid UEs so far)
+
+ PREDICTIVE-CHO ATTACK COST (min attack to induce an unintended HO; matched channel model; 288 valid UEs)
+   scheme     | D_min median (s) | feasible % | energy E (rel.)  | P(HO) @ D=0.40s %
+   reactive   |       0.72       |     99     |         1.00x    |  0.0 [0.0,0.0]
+   CHO        |       0.56       |     99     |         0.78x    |  3.8 [1.7,6.2]
+   pred-CHO   |       0.24       |     99     |         0.33x    | 95.8 [93.4,97.9]
+   guard      |       0.56       |     99     |         0.78x    |  3.8 [1.7,6.2]
+   >> GUARD preparation lead before genuine risk: median 0.32 s (target already prepared when a real escape is needed -> no execution delay)
+
+ ATTACKER-C DOSE-RESPONSE (P[unintended HO] vs D); "pred-CHO only" = temporal poisoning; GUARD should track reactive/CHO (band CLOSED)
+   D (s)  | reactive % | CHO %    | pred-CHO % | guard % 
+    0.08  |      0.0   |    0.0   |      1.4   |    0.0
+    0.16  |      0.0   |    0.0   |     18.1   |    0.0  <- pred-CHO ONLY (Attacker-C); guard blocks it
+    0.24  |      0.0   |    0.0   |     64.6   |    0.0  <- pred-CHO ONLY (Attacker-C); guard blocks it
+    0.32  |      0.0   |    0.0   |     87.5   |    0.0  <- pred-CHO ONLY (Attacker-C); guard blocks it
+    0.40  |      0.0   |    3.8   |     95.8   |    3.8  <- pred-CHO ONLY (Attacker-C); guard blocks it
+    0.56  |     25.0   |   62.5   |     97.9   |   62.5  <- pred-CHO ONLY (Attacker-C); guard blocks it
+    0.72  |     85.8   |   92.4   |     99.0   |   92.4
+    1.00  |     99.0   |   99.0   |     99.3   |   99.0
+
+ Read: the fundamental test. If pred-CHO shows the LOWEST D_min / energy and commits-after-stop,
+ then temporal prediction + conditional pre-commitment LOWER the physical attack cost of inter-RAT mobility
+ -- the base-paper predictive layer is an attack-cost amplifier, not just a mobility optimiser. If instead
+ the L3 smoothing forces pred-CHO to a HIGHER D_min, the thesis is falsified and we report that the smoothing
+ over the 400 ms window is itself a cost the attacker must pay. Either way: reactive must sustain through
+ execution (highest cost); CHO needs the sustained TTT crossing; pred-CHO needs only to shift the forecast.
+ Saved EXP122.
+[exp122] partial: 1/2 csv (56.2s)
+
+[exp123] seed=20261218 ...
+EXP-123 attack-cost map (deployment-CI) | EIRP [25  30  35  40  45  50] dBm (P_v [-50..-25]) | 24 dep x 12 UE
+  EIRP +25 (P_v -50): D_min pred-CHO 0.72 [0.72,1.00] / CHO 1.00 / reactive 1.00 s | C-band [ inf, inf]
+  EIRP +30 (P_v -45): D_min pred-CHO 0.56 [0.56,0.72] / CHO 1.00 / reactive 1.00 s | C-band [ inf, inf]
+  EIRP +35 (P_v -40): D_min pred-CHO 0.56 [0.40,0.56] / CHO 1.00 / reactive 1.00 s | C-band [0.56,0.56]
+  EIRP +40 (P_v -35): D_min pred-CHO 0.32 [0.32,0.32] / CHO 0.72 / reactive 0.72 s | C-band [0.32,0.40]
+  EIRP +45 (P_v -30): D_min pred-CHO 0.24 [0.24,0.24] / CHO 0.56 / reactive 0.72 s | C-band [0.24,0.40]
+  EIRP +50 (P_v -25): D_min pred-CHO 0.24 [0.24,0.24] / CHO 0.56 / reactive 0.56 s | C-band [0.24,0.40]
+
+ ATTACK-COST vs POWER -- D_min (s) with 95% cluster CI (lower = cheaper attack)
+   EIRP(dBm) | P_v      | reactive [lo,hi]     | CHO [lo,hi]          | pred-CHO [lo,hi]    
+        +25 |    -50  |  1.00 [0.72,1.00]   |  1.00 [1.00,1.00]   |  0.72 [0.72,1.00]
+        +30 |    -45  |  1.00 [1.00,1.00]   |  1.00 [1.00,1.00]   |  0.56 [0.56,0.72]
+        +35 |    -40  |  1.00 [1.00,1.00]   |  1.00 [0.72,1.00]   |  0.56 [0.40,0.56]
+        +40 |    -35  |  0.72 [0.72,0.72]   |  0.72 [0.72,0.72]   |  0.32 [0.32,0.32]
+        +45 |    -30  |  0.72 [0.72,0.72]   |  0.56 [0.56,0.56]   |  0.24 [0.24,0.24]
+        +50 |    -25  |  0.56 [0.56,0.56]   |  0.56 [0.56,0.56]   |  0.24 [0.24,0.24]
+
+ PAIRED deployment-difference in D_min (joint resampling; >0 and CI excluding 0 => pred-CHO strictly cheaper)
+   EIRP(dBm) | D_min(react)-D_min(pred) [lo,hi] | D_min(CHO)-D_min(pred) [lo,hi]
+        +25 |   0.28 [ 0.00, 0.28]        |   0.28 [ 0.00, 0.28]
+        +30 |   0.44 [ 0.28, 0.44]        |   0.44 [ 0.28, 0.44]
+        +35 |   0.44 [ 0.44, 0.60]        |   0.44 [ 0.16, 0.44]
+        +40 |   0.40 [ 0.40, 0.40]        |   0.40 [ 0.40, 0.40]
+        +45 |   0.48 [ 0.48, 0.48]        |   0.32 [ 0.32, 0.32]
+        +50 |   0.32 [ 0.32, 0.32]        |   0.32 [ 0.32, 0.32]
+
+ PRED-CHO P(unintended HO) SURFACE (rows=EIRP dBm, cols=D s) -- point est.; CIs in EXP123_surface_CI.csv
+   EIRP\\D  |  0.08  0.16  0.24  0.32  0.40  0.56  0.72  1.00
+      +25   |     0     0     1     2     2     5     9    17
+      +30   |     0     1     2     6    10    22    30    43
+      +35   |     0     2    11    25    35    52    66    77
+      +40   |     0     7    32    57    72    86    91    95
+      +45   |     1    18    65    88    96    98    99    99
+      +50   |     2    41    91    98   100   100   100   100
+
+   Attacker-C band (durations where ONLY pred-CHO fires), by power:
+     EIRP +25 dBm: [ inf,  inf] s
+     EIRP +30 dBm: [ inf,  inf] s
+     EIRP +35 dBm: [0.56, 0.56] s
+     EIRP +40 dBm: [0.32, 0.40] s
+     EIRP +45 dBm: [0.24, 0.40] s
+     EIRP +50 dBm: [0.24, 0.40] s
+
+ Read: pred-CHO has the lowest D_min at EVERY power (CIs confirm separation from reactive/CHO where
+ they do not overlap); all D_min fall as power rises; the Attacker-C band persists above ~35 dBm. The
+ surface + CIs are the auditable 2-D evidence for Section 9. Saved EXP123 (surface, D_min-CI, surface-CI).
+[exp123] OK (238.5s) -> 4/4 csv
+
+[exp113] seed=20261219 ...
+EXP-113 HO-scheme comparison | 24 dep x 20 UEs | tracker P_v -45.0 dBm | attack RLF + benign false-HO
+  dep  1 ( 5.0 m/s) done
+  dep  2 ( 7.5 m/s) done
+  dep  3 (10.0 m/s) done
+  dep  4 (12.5 m/s) done
+  dep  5 (15.0 m/s) done
+  dep  6 (17.5 m/s) done
+  dep  7 (20.0 m/s) done
+  dep  8 ( 5.0 m/s) done
+  dep  9 ( 7.5 m/s) done
+  dep 10 (10.0 m/s) done
+  dep 11 (12.5 m/s) done
+  dep 12 (15.0 m/s) done
+  dep 13 (17.5 m/s) done
+  dep 14 (20.0 m/s) done
+  dep 15 ( 5.0 m/s) done
+  dep 16 ( 7.5 m/s) done
+  dep 17 (10.0 m/s) done
+  dep 18 (12.5 m/s) done
+  dep 19 (15.0 m/s) done
+  dep 20 (17.5 m/s) done
+  dep 21 (20.0 m/s) done
+  dep 22 ( 5.0 m/s) done
+  dep 23 ( 7.5 m/s) done
+  dep 24 (10.0 m/s) done
+
+ HO-SCHEME COMPARISON (cluster 95% CI; tracker P_v -45.0 dBm)
+   scheme      | attack escape-denial RLF % | benign false-HO %     
+   reactive    |  24.8 [19.2,30.8]         |  76.9 [70.8,83.1]
+   predictive  |  25.4 [19.4,32.1]         |  67.5 [61.3,73.5]
+   P-CHO       |   0.0 [0.0,0.0]         |  23.5 [17.9,28.7]
+   MIE         |   0.0 [0.0,0.0]         |  13.8 [8.8,19.7]
+
+ DEFENCE COST PANEL (benefit vs cost; clean interv. = fires at all with NO attack)
+   scheme      | attack RLF % | false-HO %  | clean interv. % | prov/UE  | escape interruption
+   reactive    |      24.8    |     76.9   |         86.5    |     0    | report+cmd+T304 (needs serving link)
+   predictive  |      25.4    |     67.5   |         86.5    |     1    | report+cmd+T304
+   P-CHO       |       0.0    |     23.5   |         61.3    |     2    | T304 only (pre-delivered)
+   MIE         |       0.0    |     13.8   |         32.7    |     2    | T304 only (pre-delivered)
+   (prov/UE = modelled pre-provisioned candidate branches; reactive is on-demand. "Never worse" applies
+    to the attack-RLF column ONLY and follows from the OR outcome definition; MIE's real costs are the
+    false-HO / clean-intervention / provisioning shown here -- MIE keeps clean intervention ~0 because its
+    certificate stays silent absent an RSRP-healthy SINR collapse. Report all columns together.)
+
+ Read: reactive & predictive fail the attack (signaling-denied; forecast cannot beat a timed onset).
+ P-CHO and MIE both escape (pre-delivered command), BUT P-CHO false-fires under benign dense-net SINR
+ fluctuations (raw-threshold condition) while MIE does not (anomaly certificate). MIE = escape + do-no-harm
+ + unforgeable trigger -- its advantage over P-CHO is the certificate, not the pre-provisioning. Saved EXP113.
+[exp113] OK (68.1s) -> 1/1 csv
+
+----- DETECTOR -----
+
+[exp116] seed=20261220 ...
+EXP-116 CIA^2 learned detector | train 60 / test 40 deployments x 24 UEs | held-out seeds
+  building TRAIN set (seeds 1..60) [partial obs 60%, label noise 8%, 35% weak positives]...
+  seed-run 1/8 (offset 0)...
+      8/60 deployments
+      16/60 deployments
+      24/60 deployments
+      32/60 deployments
+      40/60 deployments
+      48/60 deployments
+      56/60 deployments
+      8/40 deployments
+      16/40 deployments
+      24/40 deployments
+      32/40 deployments
+      40/40 deployments
+
+ HELD-OUT detection (run 1):  TPR 100.0%  FPR 3.3%  accuracy 97.5%  AUC 1.000  (FPR is on the LOCALIZED congestion hotspot)
+ NON-ML baselines (fair): single-threshold acc 72.5% | Fisher LDA acc 95.0% -> CIA^2 over LDA +2.5 pp, over single-threshold +25.0 pp
+   (LDA ~ logistic => a linear detector on keystone features suffices; heavy ML not required)
+  seed-run 2/8 (offset 100000)...
+      8/60 deployments
+      16/60 deployments
+      24/60 deployments
+      32/60 deployments
+      40/60 deployments
+      48/60 deployments
+      56/60 deployments
+      8/40 deployments
+      16/40 deployments
+      24/40 deployments
+      32/40 deployments
+      40/40 deployments
+  seed-run 3/8 (offset 200000)...
+      8/60 deployments
+      16/60 deployments
+      24/60 deployments
+      32/60 deployments
+      40/60 deployments
+      48/60 deployments
+      56/60 deployments
+      8/40 deployments
+      16/40 deployments
+      24/40 deployments
+      32/40 deployments
+      40/40 deployments
+  seed-run 4/8 (offset 300000)...
+      8/60 deployments
+      16/60 deployments
+      24/60 deployments
+      32/60 deployments
+      40/60 deployments
+      48/60 deployments
+      56/60 deployments
+      8/40 deployments
+      16/40 deployments
+      24/40 deployments
+      32/40 deployments
+      40/40 deployments
+  seed-run 5/8 (offset 400000)...
+      8/60 deployments
+      16/60 deployments
+      24/60 deployments
+      32/60 deployments
+      40/60 deployments
+      48/60 deployments
+      56/60 deployments
+      8/40 deployments
+      16/40 deployments
+      24/40 deployments
+      32/40 deployments
+      40/40 deployments
+  seed-run 6/8 (offset 500000)...
+      8/60 deployments
+      16/60 deployments
+      24/60 deployments
+      32/60 deployments
+      40/60 deployments
+      48/60 deployments
+      56/60 deployments
+      8/40 deployments
+      16/40 deployments
+      24/40 deployments
+      32/40 deployments
+      40/40 deployments
+  seed-run 7/8 (offset 600000)...
+      8/60 deployments
+      16/60 deployments
+      24/60 deployments
+      32/60 deployments
+      40/60 deployments
+      48/60 deployments
+      56/60 deployments
+      8/40 deployments
+      16/40 deployments
+      24/40 deployments
+      32/40 deployments
+      40/40 deployments
+  seed-run 8/8 (offset 700000)...
+      8/60 deployments
+      16/60 deployments
+      24/60 deployments
+      32/60 deployments
+      40/60 deployments
+      48/60 deployments
+      56/60 deployments
+      8/40 deployments
+      16/40 deployments
+      24/40 deployments
+      32/40 deployments
+      40/40 deployments
+
+ HELD-OUT over 8 independent seed blocks (mean [2.5%,97.5%]):
+   TPR 97.5 [80.0,100.0] | FPR 0.4 [0.0,3.3] | acc 99.1 [95.0,100.0] | AUC 0.979 [0.833,1.000]
+   CIA^2 over LDA: +2.5 [+0.0,+7.5] pp accuracy  (if the CI straddles 0, the ML premium is not significant)
+
+ DETECTABILITY FLOOR (evasion): attacker lowers EIRP to look benign
+   EIRP (dBm)   | attack outage %  | detector TPR %  
+   EIRP   +50 dBm: building 20 attack deployments...
+       +50      |    12.3          |   100.0
+   EIRP   +40 dBm: building 20 attack deployments...
+       +40      |    10.0          |    85.0
+   EIRP   +30 dBm: building 20 attack deployments...
+       +30      |     9.8          |    50.0
+   EIRP   +20 dBm: building 20 attack deployments...
+       +20      |     6.5          |    45.0
+   EIRP   +10 dBm: building 20 attack deployments...
+       +10      |     9.0          |    15.0
+   EIRP    +0 dBm: building 20 attack deployments...
+        +0      |     6.7          |     0.0
+   EIRP   -10 dBm: building 20 attack deployments...
+       -10      |     6.5          |     0.0
+
+ ROC/PR ACROSS POWER (held-out), CIA^2 vs Fisher-LDA, 95% deployment-bootstrap CIs | balanced (20+20)/power
+   EIRP(dBm)  | CIA^2  AUC[lo,hi] / AP     | LDA  AUC[lo,hi] / AP      
+        +50  | 1.000 [1.00,1.00] / 1.000 | 1.000 [1.00,1.00] / 1.000
+        +40  | 0.925 [0.82,1.00] / 0.951 | 0.920 [0.81,1.00] / 0.947
+        +30  | 0.830 [0.68,0.95] / 0.892 | 0.818 [0.66,0.95] / 0.888
+        +20  | 0.682 [0.48,0.86] / 0.805 | 0.748 [0.58,0.90] / 0.830
+        +10  | 0.400 [0.22,0.59] / 0.566 | 0.480 [0.30,0.67] / 0.568
+   ROC/PR curves at +30 dBm saved (EXP116_roc_curve.csv, EXP116_pr_curve.csv)
+
+ Read: under HARDENED conditions (partial observability, feature noise, label noise, weak positives)
+ the learned detector now earns its score -- it should land high (~90s) but NOT trivially perfect, with FPR
+ low (congestion rejected by motion/health; coverage hole never flags because RSRP drops too). The evasion
+ table is the detectability FLOOR over absolute EIRP: as the attacker turns down to evade, BOTH its outage
+ and the detector TPR fall toward zero together -- there is no quiet-but-effective operating point, because
+ denying service requires an RSRP-healthy SINR collapse (keystone). Saved EXP116.
+[exp116] OK (3385.4s) -> 5/5 csv
+
+----- CERTIFICATE -----
+
+[exp126] seed=20261221 ...
+EXP-126 interference-invariant certificate (LINEAR; additive model; LR-CUSUM) | 24 dep x 40 UE | Ts=0.120s
+
+ T1 clean baseline: mu0=4.66e-06, sigma=2.08e-05 mW (baseline-removed)
+ T2 FADE RESIDUAL (real pipeline, deep coverage hole): median|dLambda|/sigma = 1.85
+     -> 1.8 sigma: cancellation is APPROXIMATE; set the CUSUM threshold above the fade residual
+ T9 BENIGN CONGESTION (high load, no jammer): mean shift = 1.08 sigma -> certificate responds to congestion
+     => interference-sensitive, NOT a jammer identity (separate detector decides maliciousness)
+ T4 monotonicity (additive model): slope dLambda/dJ = 1.00 (1.0 by construction = consistency check)
+ T7 THRESHOLD: Wald seed A0=0.000596 -> fading-calibrated operating A=4.03 (x6758), target ARL0=60s
+ T7 EMPIRICAL ARL0 (at operating A) = 512 samples [474,558] = 61.4 s [56.9,66.9] (clean, censored at 120s)
+
+ E[D] vs prediction 2A*sigma^2/Delta_s^2*Ts (per-standoff Delta_s=J; approx expected delay)
+   standoff(m) | J(mW)     | E[D] pred(s)   | E[D] meas(s)[CI]
+   20         |   0.0031 |        0.000  |  0.000 [0.000,0.000]
+   50         |    8e-05 |        0.065  |  0.480 [0.480,0.480]
+   100        |    5e-06 |       16.680  | 12.360 [11.040,14.280]
+   200        |  3.1e-07 |     4270.011  | 15.000 [12.600,16.800]
+   400        |    2e-08 |  1093122.746  | 15.240 [12.660,16.800]
+   800        |  1.2e-09 | 279839423.015  | 15.120 [12.600,16.800]
+
+ Read: certificate cancellation is APPROXIMATE in the real pipeline (fade residual 1.85 sigma); it is exact
+ only under matched measurement with interference-suppressed RSRP. Benign congestion raises it too (1.08 sigma),
+ so it is interference EVIDENCE, not a jammer identity. The LR-CUSUM ARL0 is measured (61.4 s) and the detection
+ delay falls as J rises, tracking the first-order prediction. Saved EXP126.
+[exp126] OK (479.4s) -> 3/3 csv
+
+----- DEFENSE -----
+
+[exp103] seed=20261222 ...
+EXP-103 mobility-aware defence | 24 dep x 20 UEs | EIRP 30 dBm | standoff [20  30] m | ICM thr 0 dB/100ms | setup 300ms
+  standoff  20 m (P_v NR -45.0 dBm)  dep  1 ( 5.0 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep  2 ( 7.5 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep  3 (10.0 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep  4 (12.5 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep  5 (15.0 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep  6 (17.5 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep  7 (20.0 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep  8 ( 5.0 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep  9 ( 7.5 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 10 (10.0 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 11 (12.5 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 12 (15.0 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 13 (17.5 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 14 (20.0 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 15 ( 5.0 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 16 ( 7.5 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 17 (10.0 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 18 (12.5 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 19 (15.0 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 20 (17.5 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 21 (20.0 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 22 ( 5.0 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 23 ( 7.5 m/s) done
+  standoff  20 m (P_v NR -45.0 dBm)  dep 24 (10.0 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep  1 ( 5.0 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep  2 ( 7.5 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep  3 (10.0 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep  4 (12.5 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep  5 (15.0 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep  6 (17.5 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep  7 (20.0 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep  8 ( 5.0 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep  9 ( 7.5 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 10 (10.0 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 11 (12.5 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 12 (15.0 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 13 (17.5 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 14 (20.0 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 15 ( 5.0 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 16 ( 7.5 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 17 (10.0 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 18 (12.5 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 19 (15.0 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 20 (17.5 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 21 (20.0 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 22 ( 5.0 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 23 ( 7.5 m/s) done
+  standoff  30 m (P_v NR -52.1 dBm)  dep 24 (10.0 m/s) done
+
+ MOBILITY-AWARE DEFENCE (per-victim escape-denial RLF %, cluster 95% CI; EIRP 30 dBm)
+
+  standoff  20 m | P_v = -45.0 dBm (NR)
+     A clean/clean            :   0.2 [0.0,1.0]
+     D undef (reactive)       :  86.5 [81.9,90.6]
+     D+old VTS (same-band)    :  86.5 [82.3,90.6]
+     D+PFE-warm (new)         :   0.0 [0.0,0.0]
+     D+PFE-cold (ablation)    :   0.0 [0.0,0.0]
+     pillar1 (freq-diversity): old-VTS 86.5% -> PFE-warm 0.0% (-86.5 pp)
+     pillar2 (pre-position)  : PFE-cold 0.0% -> PFE-warm 0.0% (+0.0 pp)
+     NEW defence closes the tracker: D 86.5% -> PFE-warm 0.0% [0.0,0.0]
+
+  standoff  30 m | P_v = -52.1 dBm (NR)
+     A clean/clean            :   0.0 [0.0,0.0]
+     D undef (reactive)       :   8.5 [4.6,13.1]
+     D+old VTS (same-band)    :   8.8 [4.8,13.3]
+     D+PFE-warm (new)         :   0.0 [0.0,0.0]
+     D+PFE-cold (ablation)    :   0.0 [0.0,0.0]
+     pillar1 (freq-diversity): old-VTS 8.8% -> PFE-warm 0.0% (-8.8 pp)
+     pillar2 (pre-position)  : PFE-cold 0.0% -> PFE-warm 0.0% (+0.0 pp)
+     NEW defence closes the tracker: D 8.5% -> PFE-warm 0.0% [0.0,0.0]
+
+ Read: the new defence and its ablations. PFE-warm should collapse the tracker (D ~87% -> ~0%).
+ old-VTS -> PFE-warm isolates pillar 1 (frequency diversity beats a same-band tracker); PFE-cold -> PFE-warm
+ isolates pillar 2 (pre-positioning: a reactively-set-up leg is denied during its setup window). Both pillars
+ must be present. The ICM early trigger also beats the RSRP-B2 lag that let arm B fail. Saved EXP103.
+[exp103] OK (127.1s) -> 1/1 csv
+
+[exp109] seed=20261223 ...
+EXP-109 MIE vs white-box adaptive attacker | 24 dep x 20 UEs | tracker P_v -45.0 dBm | onset 30s | held-out seeds
+  dep  1 ( 5.0 m/s) done
+  dep  2 ( 7.5 m/s) done
+  dep  3 (10.0 m/s) done
+  dep  4 (12.5 m/s) done
+  dep  5 (15.0 m/s) done
+  dep  6 (17.5 m/s) done
+  dep  7 (20.0 m/s) done
+  dep  8 ( 5.0 m/s) done
+  dep  9 ( 7.5 m/s) done
+  dep 10 (10.0 m/s) done
+  dep 11 (12.5 m/s) done
+  dep 12 (15.0 m/s) done
+  dep 13 (17.5 m/s) done
+  dep 14 (20.0 m/s) done
+  dep 15 ( 5.0 m/s) done
+  dep 16 ( 7.5 m/s) done
+  dep 17 (10.0 m/s) done
+  dep 18 (12.5 m/s) done
+  dep 19 (15.0 m/s) done
+  dep 20 (17.5 m/s) done
+  dep 21 (20.0 m/s) done
+  dep 22 ( 5.0 m/s) done
+  dep 23 ( 7.5 m/s) done
+  dep 24 (10.0 m/s) done
+
+ MIE vs REACTIVE — escape-denial RLF % (cluster 95% CI; tracker P_v -45.0 dBm)
+   S0 2-band (diverse free)     : reactive  53.8 [47.1,60.6]   MIE   0.0 [0.0,0.0]
+   S1 3-band (diverse jammed)   : reactive  53.8 [46.7,60.7]   MIE  52.3 [45.0,59.1]
+   S2 provisioning denied       : reactive  84.4 [80.0,88.5]   MIE  84.4 [79.8,88.5]
+
+ CERTIFICATE unevadability (fire-rate): barrage 100.0%  vs  RS-concentration 100.0%  (keystone floor)
+
+ Read: MIE SUPPLEMENTS reactive (escape = reactive-HO OR MIE), so MIE is never worse than reactive by
+ construction. S0 (diverse free): MIE adds the signaling-free certificate escape -> RLF drops below
+ reactive. S1 (3-band): no viable branch -> the branch-gate holds on serving -> MIE == reactive (feasibility
+ boundary; the attacker paid a 3rd band). S2 (provisioning denial, jam from t=0): MIE unarmed -> MIE ==
+ reactive, but the from-start jam is loud and caught by CIA2. Certificate fires under barrage AND
+ RS-concentration -> unevadable by spectral reshaping (keystone). Saved EXP109.
+[exp109] OK (75.7s) -> 1/1 csv
+
+[exp111] seed=20261224 ...
+EXP-111 feasibility validation (timing) | 24 dep x 20 UEs | S0 free branch | predicted T304* = 0.86 s (T310 1.00)
+  dep  1 ( 5.0 m/s) done
+  dep  2 ( 7.5 m/s) done
+  dep  3 (10.0 m/s) done
+  dep  4 (12.5 m/s) done
+  dep  5 (15.0 m/s) done
+  dep  6 (17.5 m/s) done
+  dep  7 (20.0 m/s) done
+  dep  8 ( 5.0 m/s) done
+  dep  9 ( 7.5 m/s) done
+  dep 10 (10.0 m/s) done
+  dep 11 (12.5 m/s) done
+  dep 12 (15.0 m/s) done
+  dep 13 (17.5 m/s) done
+  dep 14 (20.0 m/s) done
+  dep 15 ( 5.0 m/s) done
+  dep 16 ( 7.5 m/s) done
+  dep 17 (10.0 m/s) done
+  dep 18 (12.5 m/s) done
+  dep 19 (15.0 m/s) done
+  dep 20 (17.5 m/s) done
+  dep 21 (20.0 m/s) done
+  dep 22 ( 5.0 m/s) done
+  dep 23 ( 7.5 m/s) done
+  dep 24 (10.0 m/s) done
+
+ MIE escape-denial vs T304 (S0 free branch) — closed form predicts a step at T304* = 0.86 s
+   T304 (s)   | MIE denial %% [CI]   | predicted (T304 <= T304* => feasible)
+       0.10  |   0.0 [0.0,0.0]        -> feasible (~0%)
+       0.30  |   0.0 [0.0,0.0]        -> feasible (~0%)
+       0.50  |   0.0 [0.0,0.0]        -> feasible (~0%)
+       0.70  |   0.0 [0.0,0.0]        -> feasible (~0%)
+       0.90  |   0.2 [0.0,1.0]        -> infeasible (denial)
+       1.00  |   0.2 [0.0,0.8]        -> infeasible (denial)
+       1.10  |   0.6 [0.0,1.7]        -> infeasible (denial)
+       1.30  |   1.2 [0.2,2.9]        -> infeasible (denial)
+
+ Read: the closed-form timing threshold T304* = T310 - t_detect - t_access. MIE escape-denial should
+ stay ~0% for T304 <= T304* and rise sharply once T304 exceeds it -- the simulation confirming the theorem,
+ not restating it. Together with exp109 (resource condition: free branch), this gives a validated closed-form
+ escape-feasibility condition. Saved EXP111.
+[exp111] OK (53.8s) -> 1/1 csv
+
+================ SPINE DONE ================
+25 steps: 24 ok, 1 partial/no-output, 0 failed. total 1267.2 min. finished 07-Dec-2026 13:09:54
+PARTIAL: check these produced fewer CSVs than expected
+manifest -> C:\Users\IITG\Desktop\teda base paer works\matlab 5g\canonical_project_pre_smoke\canonical_project_v4\core_umi complete_implemenation\artifacts\SPINE_RUNS\20261206_160241215_seed20261203\SPINE_RUN_MANIFEST.csv
+log      -> C:\Users\IITG\Desktop\teda base paer works\matlab 5g\canonical_project_pre_smoke\canonical_project_v4\core_umi complete_implemenation\artifacts\SPINE_RUNS\20261206_160241215_seed20261203\SPINE_RUN_LOG.txt
+       <strong>exp</strong>             <strong>group</strong>             <strong>condition</strong>          <strong>status</strong>       <strong>elapsed_s</strong>     <strong>rngSeed</strong>      <strong>nDep</strong>                        <strong>options_json</strong>                                                                                <strong>outputs</strong>                                                              <strong>error</strong>   
+    <strong>__________</strong>    <strong>_______________</strong>    <strong>_________________</strong>    <strong>___________</strong>    <strong>_________</strong>    <strong>__________</strong>    <strong>____</strong>    <strong>_____________________________________________________</strong>    <strong>______________________________________________________________________________________________________________________</strong>    <strong>__________</strong>
+
+    {'exp100'}    {'geometry'   }    {0×0 char       }    {'ok'     }     117.05      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261203E+7}'               }    {'EXP100_realistic_headline.csv'                                                                                     }    {0×0 char}
+    {'exp101'}    {'geometry'   }    {0×0 char       }    {'ok'     }     481.37      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261204E+7}'               }    {'EXP101_mobile_adversary.csv'                                                                                       }    {0×0 char}
+    {'exp102'}    {'geometry'   }    {0×0 char       }    {'ok'     }     206.02      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261205E+7}'               }    {'EXP102_victim_tracking.csv'                                                                                        }    {0×0 char}
+    {'exp120'}    {'keystone'   }    {0×0 char       }    {'ok'     }     66.811      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261206E+7}'               }    {'EXP120_b2_legs.csv'                                                                                                }    {0×0 char}
+    {'exp112'}    {'keystone'   }    {0×0 char       }    {'ok'     }     41.635      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261207E+7}'               }    {'EXP112_ttt_sweep.csv'                                                                                              }    {0×0 char}
+    {'exp119'}    {'keystone'   }    {0×0 char       }    {'ok'     }     454.89      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261208E+7}'               }    {'EXP119_strength_doseresponse.csv'                                                                                  }    {0×0 char}
+    {'exp106'}    {'mechanism'  }    {0×0 char       }    {'ok'     }     132.84      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261209E+7}'               }    {'EXP106_premature_delayed.csv'                                                                                      }    {0×0 char}
+    {'exp72' }    {'mechanism'  }    {0×0 char       }    {'ok'     }     40.833      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.026121E+7}'                }    {'EXP72_escape_stages.csv'                                                                                           }    {0×0 char}
+    {'exp48' }    {'mechanism'  }    {0×0 char       }    {'ok'     }     52.431      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261211E+7}'               }    {'EXP48_rlf_2x2.csv'                                                                                                 }    {0×0 char}
+    {'exp105'}    {'mechanism'  }    {0×0 char       }    {'ok'     }     162.92      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261212E+7}'               }    {'EXP105_pingpong_taxonomy.csv'                                                                                      }    {0×0 char}
+    {'exp107'}    {'mechanism'  }    {0×0 char       }    {'ok'     }     169.43      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261213E+7}'               }    {'EXP107_pingpong_mobile.csv'                                                                                        }    {0×0 char}
+    {'exp71' }    {'integrated' }    {0×0 char       }    {'ok'     }     124.09      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261214E+7}'               }    {'EXP71_integrated.csv'                                                                                              }    {0×0 char}
+    {'exp124'}    {'scale'      }    {'defaultLoad'  }    {'ok'     }      15242      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261215E+7}'               }    {'EXP124_density_speed_crossed.csv'                                                                                  }    {0×0 char}
+    {'exp124'}    {'scale'      }    {'cellLoad_0.50'}    {'ok'     }      18789      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261215E+7,"cellLoad":0.5}'}    {'EXP124_density_speed_crossed.csv'                                                                                  }    {0×0 char}
+    {'exp124'}    {'scale'      }    {'cellLoad_0.70'}    {'ok'     }      18923      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261215E+7,"cellLoad":0.7}'}    {'EXP124_density_speed_crossed.csv'                                                                                  }    {0×0 char}
+    {'exp124'}    {'scale'      }    {'cellLoad_0.90'}    {'ok'     }      16470      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261215E+7,"cellLoad":0.9}'}    {'EXP124_density_speed_crossed.csv'                                                                                  }    {0×0 char}
+    {'exp118'}    {'control'    }    {0×0 char       }    {'ok'     }     74.464      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261216E+7}'               }    {'EXP118_multiarch_predictive.csv'                                                                                   }    {0×0 char}
+    {'exp122'}    {'control'    }    {0×0 char       }    {'partial'}     56.242      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261217E+7}'               }    {'EXP122_attacker_c_curve.csv'                                                                                       }    {0×0 char}
+    {'exp123'}    {'control'    }    {0×0 char       }    {'ok'     }      238.5      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261218E+7}'               }    {'EXP123_predCHO_surface.csv;EXP123_dmin_vs_power_CI.csv;EXP123_surface_CI.csv;EXP123_paired_dmin_diff_CI.csv'       }    {0×0 char}
+    {'exp113'}    {'control'    }    {0×0 char       }    {'ok'     }     68.141      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261219E+7}'               }    {'EXP113_ho_comparison.csv'                                                                                          }    {0×0 char}
+    {'exp116'}    {'detector'   }    {0×0 char       }    {'ok'     }     3385.4      2.0261e+07     24     {'{"nSeedRuns":8,"rngSeed":2.026122E+7}'            }    {'EXP116_cia2_heldout.csv;EXP116_cia2_evasion.csv;EXP116_rocpr_vs_power.csv;EXP116_roc_curve.csv;EXP116_pr_curve.csv'}    {0×0 char}
+    {'exp126'}    {'certificate'}    {0×0 char       }    {'ok'     }     479.35      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261221E+7}'               }    {'EXP126_delay_vs_prediction.csv;EXP126_fire_vs_D.csv;EXP126_summary.csv'                                            }    {0×0 char}
+    {'exp103'}    {'defense'    }    {0×0 char       }    {'ok'     }      127.1      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261222E+7}'               }    {'EXP103_mobility_aware_defence.csv'                                                                                 }    {0×0 char}
+    {'exp109'}    {'defense'    }    {0×0 char       }    {'ok'     }     75.651      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261223E+7}'               }    {'EXP109_mie_adaptive.csv'                                                                                           }    {0×0 char}
+    {'exp111'}    {'defense'    }    {0×0 char       }    {'ok'     }     53.754      2.0261e+07     24     {'{"nDep":24,"rngSeed":2.0261224E+7}'               }    {'EXP111_feasibility.csv'                                                                                            }    {0×0 char}
+

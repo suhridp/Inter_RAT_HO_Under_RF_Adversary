@@ -1,0 +1,9 @@
+trigger,interf,dServLeg_s,dNbrLeg_s,premature_pct
+SINR-B2,neither,0,0,0
+SINR-B2,serv-NR,-42.28,0,55
+SINR-B2,tgt-LTE,0,NaN,0
+SINR-B2,both,-42.28,NaN,0
+RSRP-B2,neither,0,0,0
+RSRP-B2,serv-NR,0,0,0
+RSRP-B2,tgt-LTE,0,0,0
+RSRP-B2,both,0,0,0

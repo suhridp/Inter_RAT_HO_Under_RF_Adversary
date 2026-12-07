@@ -1,0 +1,4 @@
+standoff_m,premature_base_pct,premature_def_pct,delay_base_ms,never_base_pct
+20,60.2083333333333,0,NaN,100
+30,90,0,NaN,100
+50,90.8333333333333,0,54180,96.8325791855204
